@@ -64,5 +64,12 @@
    "url": "zharkand-0.6.zip",
    "version": "0.6"
   }
- ]
+ ],
+ "launcher": {
+  "build": 3,
+  "sha256": "131d387ae49870b92b6d00fc3c801876473725bb369c52e88318dfa02c5a3660",
+  "size": 11860992,
+  "url": "Chayhub.exe",
+  "version": "1.2"
+ }
 }
