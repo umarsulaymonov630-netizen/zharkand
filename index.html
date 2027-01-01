@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com https://raw.githubusercontent.com; frame-src https://chayhub.firebaseapp.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Чайхаб. Лаунчер с нашими играми</title>
+<meta name="description" content="Чайхаб ставит игры, сам обновляет их и хранит твой аккаунт. Первая игра: шутер Qaltis.">
+<meta property="og:type" content="website"><meta property="og:title" content="Чайхаб"><meta property="og:description" content="Лаунчер с нашими играми. Первая игра: шутер Qaltis."><meta property="og:image" content="https://chayhub.online/share.jpg"><meta property="og:url" content="https://chayhub.online/"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://chayhub.online/"><link rel="icon" href="icon.png"><meta name="theme-color" content="#1a110c">
+<link rel="preload" href="font-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#games">К играм</a>
+<header id="top">
+  <a class="brand" href="#top" aria-label="Чайхаб, наверх"><img src="logo.png" alt="" width="46" height="46"><img src="word.png" alt="Чайхаб" width="131" height="20"></a>
+  <nav aria-label="Разделы"><a href="#games">Игры</a><a href="#news">Новости</a><a href="#get">Скачать</a></nav>
+  <button class="who" id="who" type="button"><span id="whoT">Войти</span></button>
+</header>
+<main>
+  <section class="hero">
+    <video id="loop" muted loop playsinline preload="none" poster="poster.jpg" aria-hidden="true" tabindex="-1"></video>
+    <div class="in">
+      <h1>Заходи.<br>Игра уже заварена.</h1>
+      <p>Чайхаб ставит наши игры, сам обновляет их и хранит твой аккаунт. Первая на столе: шутер Qaltis.</p>
+      <div class="row"><a class="btn red" href="#get">Скачать Чайхаб</a><button class="btn ghost" id="play" type="button">Смотреть ролик</button></div>
+    </div>
+    <button class="stop" id="stop" type="button" aria-pressed="false">Остановить видео</button>
+  </section>
+
+  <section class="game" id="games">
+    <div class="title"><h2>Qaltis</h2><p>Южный город, где всегда жарко. Две стороны, две точки и одна бомба. Играть можно с ботами, без интернета и без оплаты.</p></div>
+    <figure class="wide"><img src="s1.jpg" width="1600" height="670" loading="lazy" alt="Четверо бойцов бегут по залитой солнцем улице"></figure>
+    <div class="facts">
+      <figure><img src="s2.jpg" width="1600" height="670" loading="lazy" alt="Вид от первого лица: снайперская винтовка на площади с пальмами"><figcaption><h3>Оружие в руках</h3><p>Каждый ствол можно осмотреть, бросить и подобрать. Гильзы вылетают, затвор ходит.</p></figcaption></figure>
+      <figure><img src="s3.jpg" width="1600" height="670" loading="lazy" alt="Боец у ящиков рядом с заложенной бомбой"><figcaption><h3>Бомба и дым</h3><p>Дым закрывает улицу, граната пробивает в нём окно. Раскидки можно выучить в отдельном режиме.</p></figcaption></figure>
+      <figure><img src="s4.jpg" width="1600" height="670" loading="lazy" alt="Трое бойцов спецназа держат проход"><figcaption><h3>Рация</h3><p>Скажи «За мной» или «Держать позицию», и бойцы выполнят приказ.</p></figcaption></figure>
+    </div>
+    <p class="note">Новое имя игра получит в ближайшем обновлении. Пока в лаунчере она называется «Жарканд», а часть показанного здесь ещё проходит бета-тест.</p>
+  </section>
+
+  <section class="split" id="news">
+    <div><h2>Новости</h2><p class="dim">Их же видно в лаунчере.</p></div>
+    <div id="nl" aria-live="polite"><p class="dim">Загружаю новости…</p></div>
+  </section>
+
+  <section class="get" id="get">
+    <img src="cup.png" alt="" width="238" height="280" loading="lazy">
+    <div><h2>Скачать Чайхаб</h2><p>Запусти файл и нажми «Играть». Остальное Чайхаб сделает сам, и новые игры появятся там же.</p>
+      <div class="row"><a class="btn red" id="dl" href="https://github.com/umarsulaymonov630-netizen/zharkand/raw/main/Chayhub.exe" rel="noopener">Скачать для Windows</a><span class="dim" id="ver">Windows 10 или 11</span></div>
+      <p class="dim small" id="phone">Чайхаб работает только на компьютере с Windows. Открой эту страницу на нём.</p>
+      <p class="dim small">Windows может спросить, доверяешь ли ты новому приложению. Скачивай Чайхаб только отсюда.</p></div>
+  </section>
+</main>
+<footer><img src="word.png" alt="Чайхаб" width="131" height="20" loading="lazy"><p>Движок Godot, материалы Poly Haven, движения CMU, основа рук MakeHuman.</p></footer>
+
+<dialog id="film" aria-label="Ролик Qaltis"><button class="x" type="button" data-close aria-label="Закрыть">×</button><video id="full" controls playsinline preload="none" poster="poster.jpg"></video></dialog>
+
+<dialog id="acc" aria-labelledby="aH"><button class="x" type="button" data-close aria-label="Закрыть">×</button>
+  <h2 id="aH">Войти</h2>
+  <div id="vGuest">
+    <p class="dim" id="aP">Один аккаунт для сайта и лаунчера.</p>
+    <button class="btn google" id="goog" type="button">Войти через Google</button>
+    <p class="or"><span>или по почте</span></p>
+    <form id="fm" novalidate>
+      <label>Почта<input id="mail" type="email" name="email" autocomplete="email" maxlength="254" required></label>
+      <label id="lp">Пароль<input id="pass" type="password" name="password" autocomplete="current-password" maxlength="128" required></label>
+      <p class="dim small" id="ph" hidden>Не короче 8 знаков.</p>
+      <button class="btn red" id="go">Войти</button>
+    </form>
+    <div class="links"><button type="button" id="sw">Создать аккаунт</button><button type="button" id="fg">Забыл пароль</button></div>
+  </div>
+  <div id="vMail" hidden><p>Мы отправили письмо на <b id="mTo"></b>. Открой его и нажми на ссылку. Если письма нет, загляни в «Спам».</p><div class="col"><button class="btn red" id="mOk" type="button">Я подтвердил почту</button><button class="btn" id="mAg" type="button">Отправить ещё раз</button><button class="lnk" data-out type="button">Войти под другой почтой</button></div></div>
+  <div id="vNick" hidden><p>Придумай ник. Его увидят все, и второго такого не будет.</p><form id="fn" novalidate><label>Ник<input id="nick" name="nick" autocomplete="off" spellcheck="false" maxlength="16" required></label><p class="dim small">От 3 до 16 знаков: буквы, цифры и «_».</p><button class="btn red">Занять ник</button></form><button class="lnk" data-out type="button">Выйти</button></div>
+  <div id="vIn" hidden><div class="me"><img id="ava" src="icon.png" alt="" width="84" height="84"><div><b id="iN"></b><span id="iI" class="dim"></span></div></div><dl id="st"></dl><p class="dim small">Фото, клан и остальное меняются в лаунчере.</p><button class="btn" data-out type="button">Выйти</button></div>
+  <p class="msg" id="msg" role="status"></p>
+</dialog>
+<noscript><p class="nos">Без JavaScript не работают вход и новости, но скачать Чайхаб можно.</p></noscript>
+</body>
+</html>
