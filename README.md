@@ -12,6 +12,7 @@
 - `catalog.json`: список версий и новости
 - `catalog.sig`: цифровая подпись, без неё лаунчер не примет обновление
 - `game-*.zip`: файлы игры
+- `beta-*.zip`: пробные сборки, обычным игрокам не ставятся
 - `zharkand-0.11.zip`: прежняя версия, запасная для компьютеров, где новая не запускается
 - `Chayhub.exe`: лаунчер, из этого же файла он обновляет сам себя
 
@@ -19,6 +20,6 @@
 
 ## Кто помог
 
-Движок: Godot. Движения бойцов: CMU Graphics Lab Motion Capture Database. Материалы карты: Poly Haven, CC0.
+Движок: Godot. Движения бойцов: CMU Graphics Lab Motion Capture Database. Материалы карты: Poly Haven, CC0. Основа рук: MakeHuman, CC0.
 
 Оружие: The Free Firearm Sound Library. Остальное: авторы OpenGameArt, лицензия CC0. Голос рации: RHVoice.
