@@ -124,20 +124,78 @@
   }
  ],
  "launcher": {
-  "build": 8,
-  "sha256": "064b49c16d898927eb2258b464099a51c8a8c3ac4351bc60efe572dab612fab6",
-  "size": 19251200,
+  "build": 9,
+  "sha256": "3089355dcb6abbdfea24c33bb537c177dde632ac362f15593f88667aa7a58b1f",
+  "size": 9695744,
   "url": "Chayhub.exe",
-  "version": "1.7"
+  "version": "1.8"
  },
  "native": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 15,
+   "build": 16,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "1 января 2027",
+     "items": [
+      "Шесть языков: русский, узбекский, английский, немецкий, японский и корейский",
+      "Друзья: добавьте по нику или ID и смотрите, кто сейчас играет",
+      "Игру можно установить и удалить прямо из библиотеки",
+      "Чайхаб 1.8 стал легче: старая версия 0.11 убрана"
+     ],
+     "title": "Языки и друзья",
+     "tr": {
+      "de": {
+       "items": [
+        "Sechs Sprachen: Russisch, Usbekisch, Englisch, Deutsch, Japanisch und Koreanisch",
+        "Freunde: per Nick oder ID hinzufügen und sehen, wer spielt",
+        "Spiel direkt in der Bibliothek installieren und entfernen",
+        "Chayhub 1.8 ist schlanker: Die alte Version 0.11 ist weg"
+       ],
+       "title": "Sprachen und Freunde"
+      },
+      "en": {
+       "items": [
+        "Six languages: Russian, Uzbek, English, German, Japanese and Korean",
+        "Friends: add them by nickname or ID and see who is playing",
+        "Install and remove the game right from the library",
+        "Chayhub 1.8 is lighter: the old 0.11 version is gone"
+       ],
+       "title": "Languages and friends"
+      },
+      "ja": {
+       "items": [
+        "6言語に対応：ロシア語、ウズベク語、英語、ドイツ語、日本語、韓国語",
+        "フレンド：名前かIDで追加して、プレイ中か確認",
+        "ライブラリから直接インストール・削除",
+        "Chayhub 1.8が軽量に：旧版0.11を削除"
+       ],
+       "title": "言語とフレンド"
+      },
+      "ko": {
+       "items": [
+        "여섯 언어: 러시아어, 우즈베크어, 영어, 독일어, 일본어, 한국어",
+        "친구: 닉네임이나 ID로 추가하고 누가 플레이 중인지 확인",
+        "라이브러리에서 바로 설치하고 삭제",
+        "Chayhub 1.8이 가벼워졌습니다: 예전 0.11 버전 제거"
+       ],
+       "title": "언어와 친구"
+      },
+      "uz": {
+       "items": [
+        "Olti til: rus, oʻzbek, ingliz, nemis, yapon va koreys",
+        "Doʻstlar: nik yoki ID orqali qoʻshing va kim oʻynayotganini koʻring",
+        "Oʻyinni kutubxonadan oʻrnatish va oʻchirish mumkin",
+        "Chayhub 1.8 yengillashdi: eski 0.11 versiyasi olib tashlandi"
+       ],
+       "title": "Tillar va doʻstlar"
+      }
+     },
+     "version": "0.14"
+    },
     {
      "date": "1 января 2027",
      "items": [
@@ -286,38 +344,38 @@
      "url": "game-engine.zip"
     },
     {
-     "sha256": "e84b99933d1e212caec780b6ef6a827260ff9c1fa64726972d26f08a3fe87ee8",
+     "sha256": "69141ebf32a5a5c479fdee8eaaf63559b60e33fa03b12b4efb6785cd82980392",
      "size": 37698766,
-     "url": "game-0.13-1.zip"
+     "url": "game-0.14-1.zip"
     },
     {
      "sha256": "ed66b3373f80f6e8103ca86e4a9faeda61ec3b1fdca3d1071ca1f81549d9147c",
      "size": 31396736,
-     "url": "game-0.13-2.zip"
+     "url": "game-0.14-2.zip"
     },
     {
      "sha256": "ea951c52757a2ee3b2a55b06ef49a1a983ee3d8a6bc2591bfe06a7600a42f144",
      "size": 30057229,
-     "url": "game-0.13-3.zip"
+     "url": "game-0.14-3.zip"
     },
     {
      "sha256": "f89569db14dd9c355071450093f717eb150f974420707b44ebadd68c1f312186",
      "size": 37492136,
-     "url": "game-0.13-4.zip"
+     "url": "game-0.14-4.zip"
     },
     {
-     "sha256": "fe3ceef3055be6a4c505dda51a286a8dc7075bdbe0681359b7f5c6ebc477413a",
-     "size": 38010891,
-     "url": "game-0.13-5.zip"
+     "sha256": "2a4603ec97bbb0049352f5ca2094f1d855d100b5a1ada7e5eba553bcd00224d4",
+     "size": 38033733,
+     "url": "game-0.14-5.zip"
     },
     {
-     "sha256": "6e2c29c562df5c377a2ab7e5c50c643a26c427cf2c2b56bc994626bb0381d3db",
-     "size": 1122679,
-     "url": "game-0.13-6.zip"
+     "sha256": "7ce335d9ade7336d4863ba22b221441a0e72c7cfa2434563e3f9f5b93d03c905",
+     "size": 1277482,
+     "url": "game-0.14-6.zip"
     }
    ],
-   "size": 215830633,
-   "version": "0.13"
+   "size": 216008278,
+   "version": "0.14"
   }
  ]
 }
