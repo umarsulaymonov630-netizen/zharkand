@@ -31,19 +31,18 @@
   </section>
 
   <section class="game" id="games">
-    <div class="title"><h2>Qaltis</h2><p>Южный город, где всегда жарко. Две стороны, две точки и одна бомба. Играть можно с ботами, без интернета и без оплаты.</p></div>
+    <div class="title"><h2 class="lg"><img src="qaltis.svg" alt="Qaltis" width="330" height="70"></h2><p> Две стороны, две точки и одна бомба. Играть можно с ботами, без интернета и без оплаты.</p></div>
     <figure class="wide"><img src="s1.jpg" width="1600" height="670" loading="lazy" alt="Четверо бойцов бегут по залитой солнцем улице"></figure>
     <div class="facts">
       <figure><img src="s2.jpg" width="1600" height="670" loading="lazy" alt="Вид от первого лица: снайперская винтовка на площади с пальмами"><figcaption><h3>Оружие в руках</h3><p>Каждый ствол можно осмотреть, бросить и подобрать. Гильзы вылетают, затвор ходит.</p></figcaption></figure>
-      <figure><img src="s3.jpg" width="1600" height="670" loading="lazy" alt="Боец у ящиков рядом с заложенной бомбой"><figcaption><h3>Бомба и дым</h3><p>Дым закрывает улицу, граната пробивает в нём окно. Раскидки можно выучить в отдельном режиме.</p></figcaption></figure>
+      <figure><img src="s3.jpg" width="1600" height="670" loading="lazy" alt="Боец у ящиков рядом с заложенной бомбой"><figcaption><h3>Бомба и дым</h3><p>Дым закрывает улицу, граната пробивает в нём окно.</p></figcaption></figure>
       <figure><img src="s4.jpg" width="1600" height="670" loading="lazy" alt="Трое бойцов спецназа держат проход"><figcaption><h3>Рация</h3><p>Скажи «За мной» или «Держать позицию», и бойцы выполнят приказ.</p></figcaption></figure>
     </div>
-    <p class="note">Раньше игра называлась «Жарканд». Теперь это имя её первой карты.</p>
   </section>
 
   <section class="split" id="news">
-    <div><h2>Новости</h2><p class="dim">Их же видно в лаунчере.</p></div>
-    <div id="nl" aria-live="polite"><p class="dim">Загружаю новости…</p></div>
+    <div><h2>Новости</h2><p class="dim">Нажми, чтобы прочитать.</p></div>
+    <div id="nl" class="nw" aria-live="polite"><p class="dim">Загружаю новости…</p></div>
   </section>
 
   <section class="get" id="get">
@@ -53,6 +52,7 @@
       <p class="dim small" id="phone">Чайхаб работает только на компьютере с Windows. Открой эту страницу на нём.</p>
       <p class="dim small">Windows может спросить, доверяешь ли ты новому приложению. Скачивай Чайхаб только отсюда.</p></div>
   </section>
+<dialog id="nws" aria-label="Новости"><header><h3>Новости</h3><button class="btn ghost" id="nwX" type="button" data-close>Закрыть</button></header><div id="nwL" class="nw"></div><div id="nwT"></div></dialog>
 </main>
 <footer><img src="word.png" alt="Чайхаб" width="131" height="20" loading="lazy"><p>Движок Godot, материалы Poly Haven, движения CMU, основа рук MakeHuman.</p></footer>
 
