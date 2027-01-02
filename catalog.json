@@ -2,7 +2,7 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 23,
+   "build": 24,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
@@ -10,141 +10,504 @@
     {
      "date": "2 января 2027",
      "items": [
-      "Новая бомба на клавише 5, установка 3 секунды",
-      "Взрыв с ударной волной",
+      "Новый экран боя",
+      "Новый логотип и ярлык Qaltis",
+      "Все новости в одном окне"
+     ],
+     "title": "Новый вид",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Neue Kampfanzeige",
+        "Neues Qaltis-Logo und Verknüpfung",
+        "Alle Neuigkeiten in einem Fenster"
+       ],
+       "title": "Neuer Look"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "New match screen",
+        "New Qaltis logo and shortcut",
+        "All news in one window"
+       ],
+       "title": "New look"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "新しい対戦画面",
+        "Qaltisの新ロゴとショートカット",
+        "ニュースを1つの画面に"
+       ],
+       "title": "新しい見た目"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "새 전투 화면",
+        "새 Qaltis 로고와 바로가기",
+        "모든 소식을 한 창에서"
+       ],
+       "title": "새로운 모습"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "Yangi jang ekrani",
+        "Yangi logotip va Qaltis yorligʻi",
+        "Barcha yangiliklar bitta oynada"
+       ],
+       "title": "Yangi koʻrinish"
+      }
+     },
+     "version": "0.15 бета 8"
+    },
+    {
+     "date": "2 января 2027",
+     "items": [
+      "Бомба на клавише 5, установка 3 секунды",
       "Кусачки: обезвреживание за 5 секунд вместо 10",
       "Новый пистолет USP-S",
-      "У M4A1-S снимается глушитель: правая кнопка мыши",
-      "Режим «Прогулка» без ботов"
+      "У M4A1-S снимается глушитель",
+      "Режим «Прогулка»"
      ],
-     "title": "Бомба, кусачки, USP-S",
+     "title": "Бомба и USP-S",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Bombe auf Taste 5, Legen dauert 3 Sekunden",
+        "Zange: Entschärfen in 5 statt 10 Sekunden",
+        "Neue Pistole USP-S",
+        "Schalldämpfer der M4A1-S abnehmbar",
+        "Modus „Rundgang“"
+       ],
+       "title": "Bombe und USP-S"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Bomb on key 5, plant takes 3 seconds",
+        "Defuse kit: 5 seconds instead of 10",
+        "New pistol USP-S",
+        "The M4A1-S silencer comes off",
+        "Walk mode"
+       ],
+       "title": "Bomb and USP-S"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "爆弾はキー5、設置は3秒",
+        "解除キット：10秒が5秒に",
+        "新しい拳銃USP-S",
+        "M4A1-Sの消音器が着脱可能",
+        "散歩モード"
+       ],
+       "title": "爆弾とUSP-S"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "폭탄은 5번 키, 설치 3초",
+        "해체 키트: 10초 대신 5초",
+        "새 권총 USP-S",
+        "M4A1-S 소음기 탈착 가능",
+        "산책 모드"
+       ],
+       "title": "폭탄과 USP-S"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "Bomba 5-tugmada, oʻrnatish 3 soniya",
+        "Ombir: zararsizlantirish 10 emas, 5 soniya",
+        "Yangi toʻpponcha USP-S",
+        "M4A1-S ovoz pasaytirgichi yechiladi",
+        "«Sayr» rejimi"
+       ],
+       "title": "Bomba va USP-S"
+      }
+     },
      "version": "0.15 бета 7"
     },
     {
      "date": "2 января 2027",
      "items": [
-      "Формат 4:3 и своё разрешение больше не в пикселях: надписи всегда чёткие, картинка сглаживается",
-      "По лестницам ходится ровно, боец не цепляется за углы и перила",
-      "Горшки, корзины и шины больше не держат",
-      "Боец в меню «Ночного храма» стоит на земле, крышки камней не светятся"
+      "Формат 4:3 без пикселей",
+      "Исправлены лестницы и мелкие предметы"
      ],
-     "title": "Чёткая картинка и лестницы",
+     "title": "Чёткая картинка",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Scharfes 4:3-Format",
+        "Treppen und kleine Objekte korrigiert"
+       ],
+       "title": "Scharfes Bild"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Crisp 4:3 format",
+        "Stairs and small objects fixed"
+       ],
+       "title": "Sharp picture"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "4:3もくっきり表示",
+        "階段と小物を修正"
+       ],
+       "title": "くっきりした画面"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "선명한 4:3 화면",
+        "계단과 작은 물체 수정"
+       ],
+       "title": "선명한 화면"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "Pikselsiz 4:3 formati",
+        "Zinapoyalar va mayda buyumlar tuzatildi"
+       ],
+       "title": "Tiniq tasvir"
+      }
+     },
      "version": "0.15 бета 6"
     },
     {
      "date": "2 января 2027",
      "items": [
-      "Игра с другом по коду: вместе или друг против друга, пустые места занимают боты",
-      "Три легендарных скина: «Золотой беркут», «Самарканд», «Громовержец»",
-      "Выбор карты. На Жарканде только командный бой и гонка оружия, без точек А и Б",
-      "Новый экран боя с крупными цифрами и черепами за убийства",
-      "«Беркут» достаётся и осматривается по-новому, у выстрелов новый огонь и дым",
-      "Больше деталей на «Энергоблоке» и в «Ночном храме»",
-      "NetGraph стал тонкой строкой в углу и виден только в бою",
-      "Игра легче для слабых компьютеров"
+      "Комнаты по коду",
+      "Три легендарных скина",
+      "Выбор карты"
      ],
-     "title": "Играем вместе",
+     "title": "Игра с другом",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Räume per Code",
+        "Drei legendäre Skins",
+        "Kartenauswahl"
+       ],
+       "title": "Mit Freund spielen"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Rooms by code",
+        "Three legendary skins",
+        "Map choice"
+       ],
+       "title": "Play with a friend"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "コードで入る部屋",
+        "伝説スキン3種",
+        "マップ選択"
+       ],
+       "title": "フレンドと遊ぶ"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "코드로 입장하는 방",
+        "전설 스킨 3종",
+        "맵 선택"
+       ],
+       "title": "친구와 플레이"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "Kod bilan xonalar",
+        "Uchta afsonaviy skin",
+        "Xarita tanlash"
+       ],
+       "title": "Doʻst bilan oʻyin"
+      }
+     },
      "version": "0.15 бета 5"
     },
     {
      "date": "2 января 2027",
      "items": [
-      "Урон, броня и шлем как в CS: «Бархан» убивает в голову одной пулей",
-      "Круглая закупка, значки в ленте убийств, пули пробивают тонкие стены",
-      "Круглый радар, NetGraph, формат 4:3 и разрешения, свой прицел с кодом",
-      "M4A1-S с глушителем, новые звуки и анимации всего оружия",
-      "Маркет: «Купить», поздравление и «Новое» в инвентаре, 12 новых достижений",
-      "Режим «Раскидка» убран"
+      "«Энергоблок» и «Ночной храм»",
+      "Новая закупка и лента убийств",
+      "Форматы экрана и свой прицел",
+      "M4A1-S и 12 достижений"
      ],
-     "title": "Бой по-новому",
+     "title": "Две новые карты",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Kraftwerk und Nachttempel",
+        "Neues Kaufmenü und Killfeed",
+        "Bildformate und eigenes Fadenkreuz",
+        "M4A1-S und 12 Erfolge"
+       ],
+       "title": "Zwei neue Karten"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Power Unit and Night Temple",
+        "New buy menu and kill feed",
+        "Screen formats and custom crosshair",
+        "M4A1-S and 12 achievements"
+       ],
+       "title": "Two new maps"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "「発電所」と「夜の神殿」",
+        "新しい購入画面とキルログ",
+        "画面比率と自作照準",
+        "M4A1-Sと12の実績"
+       ],
+       "title": "新マップ2つ"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "발전소와 밤의 사원",
+        "새 구매 메뉴와 킬 로그",
+        "화면 비율과 나만의 조준점",
+        "M4A1-S와 업적 12개"
+       ],
+       "title": "새 맵 2개"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "«Energoblok» va «Tungi ibodatxona»",
+        "Yangi xarid va oʻldirishlar tasmasi",
+        "Ekran formatlari va oʻz nishoningiz",
+        "M4A1-S va 12 yutuq"
+       ],
+       "title": "Ikki yangi xarita"
+      }
+     },
      "version": "0.15 бета 4"
     },
     {
      "date": "1 января 2027",
      "items": [
-      "Ножи можно купить за серебро: «Бабочка» 20 000, пять золотых по 100 000",
-      "Каждый игрок может взять только один нож",
-      "Серебро идёт за время в матчах, за победу в полтора раза больше",
-      "Новая анимация ножа: рука подкидывает, раскрывает и ловит ручку",
-      "У разработчика серебро, деньги и патроны не кончаются, все ножи бесплатно"
+      "Ножи за серебро",
+      "Один нож на игрока",
+      "Новая анимация ножа"
      ],
-     "title": "Маркет открыт",
+     "title": "Маркет",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Messer für Silber",
+        "Ein Messer pro Spieler",
+        "Neue Messeranimation"
+       ],
+       "title": "Markt"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "Knives for silver",
+        "One knife per player",
+        "New knife animation"
+       ],
+       "title": "Market"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "銀でナイフを購入",
+        "ナイフは1人1本",
+        "ナイフの新モーション"
+       ],
+       "title": "マーケット"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "은으로 사는 칼",
+        "플레이어당 칼 1개",
+        "새 칼 애니메이션"
+       ],
+       "title": "마켓"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Kumushga pichoqlar",
+        "Har oʻyinchiga bitta pichoq",
+        "Pichoqning yangi animatsiyasi"
+       ],
+       "title": "Market"
+      }
+     },
      "version": "0.15 бета 3"
     },
     {
      "date": "1 января 2027",
      "items": [
-      "Шесть ножей «Бабочка»: сталь, «Кровавый след», «Грозовая тень», «Яд», «Туманность» и «Золотой эмир»",
-      "Новый раздел «Маркет»: каждый нож можно осмотреть и покрутить в руке. Продажа откроется позже",
-      "Новая валюта «Серебро»: за матчи и 14 достижений",
-      "Клавиша F: нож раскрывается и крутится на ладони"
+      "Шесть ножей",
+      "Серебро за матчи и достижения"
      ],
-     "title": "Нож-бабочка и Маркет",
+     "title": "Нож «Бабочка»",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Sechs Messer",
+        "Silber für Matches und Erfolge"
+       ],
+       "title": "Butterflymesser"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "Six knives",
+        "Silver for matches and achievements"
+       ],
+       "title": "Butterfly knife"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "ナイフ6種",
+        "試合と実績で銀を獲得"
+       ],
+       "title": "バタフライナイフ"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "칼 6종",
+        "경기와 업적으로 은 획득"
+       ],
+       "title": "나비칼"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Oltita pichoq",
+        "Oʻyin va yutuqlar uchun kumush"
+       ],
+       "title": "«Kapalak» pichogʻi"
+      }
+     },
      "version": "0.15 бета 2"
     },
     {
      "date": "1 января 2027",
      "items": [
-      "Новый тяжёлый пистолет «Беркут»: урон 58, 7 патронов, сильная отдача",
-      "Клавиша F: «Беркут» крутится на пальце",
-      "В закупке он на клавише 0, стоит $700",
-      "«Кобра» теперь стоит $600"
+      "Урон 58, 7 патронов, $700"
      ],
      "title": "Пистолет «Беркут»",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "58 Schaden, 7 Schuss, 700 $"
+       ],
+       "title": "Pistole „Berkut“"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "58 damage, 7 rounds, $700"
+       ],
+       "title": "Berkut pistol"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "ダメージ58、7発、$700"
+       ],
+       "title": "拳銃「ベルクート」"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "피해 58, 7발, $700"
+       ],
+       "title": "권총 베르쿠트"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Zarar 58, 7 oʻq, $700"
+       ],
+       "title": "«Berkut» toʻpponchasi"
+      }
+     },
      "version": "0.15 бета 1"
     },
     {
      "date": "1 января 2027",
      "items": [
-      "Шесть языков: русский, узбекский, английский, немецкий, японский и корейский",
-      "Друзья: добавьте по нику или ID и смотрите, кто сейчас играет",
-      "Игру можно установить и удалить прямо из библиотеки",
-      "Чайхаб 1.8 стал легче: старая версия 0.11 убрана"
+      "Шесть языков",
+      "Друзья по нику или ID",
+      "Установка и удаление из библиотеки"
      ],
      "title": "Языки и друзья",
      "tr": {
       "de": {
+       "date": "1. Januar 2027",
        "items": [
-        "Sechs Sprachen: Russisch, Usbekisch, Englisch, Deutsch, Japanisch und Koreanisch",
-        "Freunde: per Nick oder ID hinzufügen und sehen, wer spielt",
-        "Spiel direkt in der Bibliothek installieren und entfernen",
-        "Chayhub 1.8 ist schlanker: Die alte Version 0.11 ist weg"
+        "Sechs Sprachen",
+        "Freunde per Nick oder ID",
+        "Installieren und Entfernen in der Bibliothek"
        ],
        "title": "Sprachen und Freunde"
       },
       "en": {
+       "date": "January 1, 2027",
        "items": [
-        "Six languages: Russian, Uzbek, English, German, Japanese and Korean",
-        "Friends: add them by nickname or ID and see who is playing",
-        "Install and remove the game right from the library",
-        "Chayhub 1.8 is lighter: the old 0.11 version is gone"
+        "Six languages",
+        "Friends by nickname or ID",
+        "Install and remove from the library"
        ],
        "title": "Languages and friends"
       },
       "ja": {
+       "date": "2027年1月1日",
        "items": [
-        "6言語に対応：ロシア語、ウズベク語、英語、ドイツ語、日本語、韓国語",
-        "フレンド：名前かIDで追加して、プレイ中か確認",
-        "ライブラリから直接インストール・削除",
-        "Chayhub 1.8が軽量に：旧版0.11を削除"
+        "6言語",
+        "名前かIDで友達追加",
+        "ライブラリから導入と削除"
        ],
        "title": "言語とフレンド"
       },
       "ko": {
+       "date": "2027년 1월 1일",
        "items": [
-        "여섯 언어: 러시아어, 우즈베크어, 영어, 독일어, 일본어, 한국어",
-        "친구: 닉네임이나 ID로 추가하고 누가 플레이 중인지 확인",
-        "라이브러리에서 바로 설치하고 삭제",
-        "Chayhub 1.8이 가벼워졌습니다: 예전 0.11 버전 제거"
+        "6개 언어",
+        "닉네임이나 ID로 친구 추가",
+        "라이브러리에서 설치와 삭제"
        ],
        "title": "언어와 친구"
       },
       "uz": {
+       "date": "2027-yil 1-yanvar",
        "items": [
-        "Olti til: rus, oʻzbek, ingliz, nemis, yapon va koreys",
-        "Doʻstlar: nik yoki ID orqali qoʻshing va kim oʻynayotganini koʻring",
-        "Oʻyinni kutubxonadan oʻrnatish va oʻchirish mumkin",
-        "Chayhub 1.8 yengillashdi: eski 0.11 versiyasi olib tashlandi"
+        "Oltita til",
+        "Nik yoki ID boʻyicha doʻstlar",
+        "Kutubxonadan oʻrnatish va oʻchirish"
        ],
        "title": "Tillar va doʻstlar"
       }
@@ -154,208 +517,608 @@
     {
      "date": "1 января 2027",
      "items": [
-      "Новое имя игры: Qaltis. Жарканд остался первой картой",
-      "Новое главное меню и инвентарь: всё оружие можно осмотреть и дать бойцу",
-      "Всё оружие сделано заново, руки в перчатках держат каждое по его форме",
-      "Объёмный дым: пули делают в нём дыры, граната раздувает",
-      "Три силы броска гранаты и режим «Раскидка» с 19 бросками",
-      "Рация: бойцы слушаются приказов. Есть и чат на Y",
-      "G выбрасывает оружие, 5 выбрасывает бомбу, F осматривает оружие",
-      "Любую клавишу можно поменять или отключить, подходят кнопки мыши",
-      "Приближение только у снайперских винтовок",
-      "Карта подробнее: вывески, провода, трещины, гильзы",
-      "Чайхаб 1.7: тег клана до 10 знаков"
+      "Новое имя игры",
+      "Новое меню и инвентарь",
+      "Объёмный дым",
+      "Рация и чат",
+      "Любую клавишу можно поменять"
      ],
-     "title": "Игра теперь называется Qaltis",
+     "title": "Qaltis",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Neuer Name des Spiels",
+        "Neues Menü und Inventar",
+        "Volumetrischer Rauch",
+        "Funk und Chat",
+        "Jede Taste ist änderbar"
+       ],
+       "title": "Qaltis"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "New game name",
+        "New menu and inventory",
+        "Volumetric smoke",
+        "Radio and chat",
+        "Every key can be changed"
+       ],
+       "title": "Qaltis"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "ゲームの新しい名前",
+        "新しいメニューと持ち物",
+        "立体的な煙",
+        "無線とチャット",
+        "すべてのキーを変更可能"
+       ],
+       "title": "Qaltis"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "게임의 새 이름",
+        "새 메뉴와 인벤토리",
+        "입체 연기",
+        "무전과 채팅",
+        "모든 키 변경 가능"
+       ],
+       "title": "Qaltis"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Oʻyinning yangi nomi",
+        "Yangi menyu va inventar",
+        "Hajmli tutun",
+        "Ratsiya va chat",
+        "Istalgan tugmani oʻzgartirish mumkin"
+       ],
+       "title": "Qaltis"
+      }
+     },
      "version": "0.13"
     },
     {
      "date": "1 января 2027",
      "items": [
-      "Игра переписана на Godot: новый свет, тени и материалы",
-      "Бойцы ходят и бегают по записям движений настоящих людей",
-      "Новое меню, закупка, настройки и выбор стороны",
-      "Четыре уровня качества: от слабых ноутбуков до мощных компьютеров",
-      "У пистолетов и дробовика больше нет прицеливания"
+      "Новый свет, тени и материалы",
+      "Новые движения бойцов",
+      "Четыре уровня качества"
      ],
      "title": "Новый движок",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Neues Licht, neue Schatten und Materialien",
+        "Neue Bewegungen der Kämpfer",
+        "Vier Qualitätsstufen"
+       ],
+       "title": "Neue Engine"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "New light, shadows and materials",
+        "New soldier movement",
+        "Four quality levels"
+       ],
+       "title": "New engine"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "光、影、質感を一新",
+        "兵士の新モーション",
+        "画質は4段階"
+       ],
+       "title": "新エンジン"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "새로운 빛, 그림자, 재질",
+        "병사의 새 움직임",
+        "네 가지 화질"
+       ],
+       "title": "새 엔진"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Yangi yorugʻlik, soya va materiallar",
+        "Jangchilarning yangi harakatlari",
+        "Toʻrtta sifat darajasi"
+       ],
+       "title": "Yangi dvigatel"
+      }
+     },
      "version": "0.12"
     },
     {
      "date": "1 января 2027",
      "items": [
       "Вход через Google или почту",
-      "У каждого игрока свой ID и ник, который никто не повторит",
-      "Очки, звание и достижения хранятся в аккаунте",
-      "Можно играть и без аккаунта"
+      "Свой ID и ник",
+      "Звание и достижения в аккаунте"
      ],
      "title": "Аккаунты",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Anmeldung mit Google oder E-Mail",
+        "Eigene ID und Nick",
+        "Rang und Erfolge im Konto"
+       ],
+       "title": "Konten"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "Sign in with Google or email",
+        "Your own ID and nickname",
+        "Rank and achievements in the account"
+       ],
+       "title": "Accounts"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "Googleかメールでログイン",
+        "自分のIDと名前",
+        "階級と実績をアカウントに保存"
+       ],
+       "title": "アカウント"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "Google 또는 이메일 로그인",
+        "나만의 ID와 닉네임",
+        "계급과 업적을 계정에 저장"
+       ],
+       "title": "계정"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Google yoki pochta orqali kirish",
+        "Oʻz ID va nikingiz",
+        "Unvon va yutuqlar akkauntda"
+       ],
+       "title": "Akkauntlar"
+      }
+     },
      "version": "0.11"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Перед матчем можно выбрать сторону: «Щит» или «Жало»",
-      "Бомбу ставит только «Жало», спецназ всегда защищает",
-      "Режим с бомбой идёт до 16 побед, после 15 раундов команды меняются сторонами, 15:15 ничья",
-      "Если бомба стоит и защитники убиты, раунд заканчивается сразу",
-      "Проигравшим подряд платят больше, матчи стали ровнее",
-      "Защитники держат углы и зовут друг друга на помощь"
+      "Выбор стороны",
+      "Смена сторон после 15 раундов",
+      "Защитники держат углы"
      ],
-     "title": "Стороны и 16 побед",
+     "title": "Матч до 16 побед",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Seitenwahl",
+        "Seitenwechsel nach 15 Runden",
+        "Verteidiger halten Winkel"
+       ],
+       "title": "Match bis 16 Siege"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Side choice",
+        "Sides switch after 15 rounds",
+        "Defenders hold angles"
+       ],
+       "title": "First to 16 rounds"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "陣営の選択",
+        "15ラウンドで攻守交代",
+        "守備側が角を警戒"
+       ],
+       "title": "16勝先取の試合"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "진영 선택",
+        "15라운드 후 진영 교체",
+        "수비수가 모퉁이를 지킴"
+       ],
+       "title": "16승 선취 경기"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Tomonni tanlash",
+        "15 raunddan keyin tomon almashish",
+        "Himoyachilar burchaklarni qoʻriqlaydi"
+       ],
+       "title": "16 gʻalabagacha oʻyin"
+      }
+     },
      "version": "0.10"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Все 11 видов оружия сделаны заново по новым моделям",
-      "Нож теперь M9",
-      "В виде от первого лица настоящие руки бойца, перезарядку видно целиком",
-      "Прицеливаться можно через мушку и целик"
+      "Все 11 видов оружия сделаны заново",
+      "Новая перезарядка от первого лица"
      ],
-     "title": "Новое оружие",
+     "title": "Оружие",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Alle 11 Waffen neu gemacht",
+        "Neues Nachladen aus der Ich-Sicht"
+       ],
+       "title": "Waffen"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "All 11 weapons remade",
+        "New first-person reload"
+       ],
+       "title": "Weapons"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "全11種の武器を作り直し",
+        "一人称の新リロード"
+       ],
+       "title": "武器"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "무기 11종 모두 새로 제작",
+        "새 1인칭 재장전"
+       ],
+       "title": "무기"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "11 xil qurol qaytadan yasaldi",
+        "Birinchi shaxsdan yangi qayta oʻqlash"
+       ],
+       "title": "Qurol"
+      }
+     },
      "version": "0.9"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Бойцы двигаются мягко: пружинят, наклоняются на бегу, переступают на месте",
-      "Обе руки лежат на оружии, пальцы сжаты, при перезарядке рука тянется к магазину",
-      "При смерти тело падает по-настоящему, каждый раз по-разному",
-      "Оружие убитых выпадает на землю, его можно подобрать (E или кнопка на телефоне)"
+      "Новые движения и падение",
+      "Оружие убитых можно подобрать"
      ],
-     "title": "Живые бойцы",
+     "title": "Бойцы",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Neue Bewegungen und Stürze",
+        "Waffen Gefallener aufheben"
+       ],
+       "title": "Kämpfer"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "New movement and falls",
+        "Pick up dropped weapons"
+       ],
+       "title": "Soldiers"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "新しい動きと倒れ方",
+        "落ちた武器を拾える"
+       ],
+       "title": "兵士"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "새 움직임과 쓰러짐",
+        "떨어진 무기 줍기"
+       ],
+       "title": "병사"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Yangi harakatlar va yiqilish",
+        "Oʻlganlar qurolini olish mumkin"
+       ],
+       "title": "Jangchilar"
+      }
+     },
      "version": "0.8"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Карта сделана заново: старый город с базаром, крытыми проходами и площадями",
-      "Настоящие материалы: камень, глина, дерево, ткань",
-      "Свет в домах и тени на улицах просчитаны заранее, в помещениях стало видно",
-      "Навесы, окна, двери и фонари больше не висят в воздухе и не налезают друг на друга",
-      "Боты не застревают в углах"
+      "Карта сделана заново",
+      "Новые материалы и свет"
      ],
-     "title": "Новый Жарканд",
+     "title": "Жарканд",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Karte neu gebaut",
+        "Neue Materialien und neues Licht"
+       ],
+       "title": "Scharkand"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Map rebuilt",
+        "New materials and light"
+       ],
+       "title": "Zharkand"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "マップを作り直し",
+        "新しい質感と光"
+       ],
+       "title": "ジャルカンド"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "맵 새로 제작",
+        "새 재질과 빛"
+       ],
+       "title": "자르칸트"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Xarita qaytadan yasaldi",
+        "Yangi materiallar va yorugʻlik"
+       ],
+       "title": "Jarkand"
+      }
+     },
      "version": "0.7"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Игра «Рубеж» теперь называется «Жарканд», город жары",
-      "Лаунчер «Застава» стал «Чайхабом»",
-      "Звание, настройки и время в игре переезжают сами"
+      "Новый облик бойцов"
      ],
-     "title": "Новое имя: Жарканд",
-     "version": "0.6"
-    },
-    {
-     "date": "31 декабря 2026",
-     "items": [
-      "Обе команды получили новый облик: оперативники и наёмники",
-      "Бойцы держат каждое оружие двумя руками",
-      "Голубая метка над союзниками, чтобы не путать их с врагами"
-     ],
-     "title": "Новые бойцы",
+     "title": "Две команды",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Neues Aussehen der Kämpfer"
+       ],
+       "title": "Zwei Teams"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "New look of the soldiers"
+       ],
+       "title": "Two teams"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "兵士の新しい見た目"
+       ],
+       "title": "2つのチーム"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "병사의 새 외형"
+       ],
+       "title": "두 팀"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Jangchilarning yangi koʻrinishi"
+       ],
+       "title": "Ikki jamoa"
+      }
+     },
      "version": "0.5"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Обновления теперь ставятся сами",
-      "Звание и достижения видны в профиле лаунчера",
-      "Настройки и очки из старого Rubezh.exe сохраняются"
+      "Обновления ставятся сами"
      ],
-     "title": "Игра переехала в лаунчер",
+     "title": "Лаунчер",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Updates installieren sich selbst"
+       ],
+       "title": "Launcher"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Updates install by themselves"
+       ],
+       "title": "Launcher"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "更新は自動"
+       ],
+       "title": "ランチャー"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "자동 업데이트"
+       ],
+       "title": "런처"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Yangilanishlar oʻzi oʻrnatiladi"
+       ],
+       "title": "Launcher"
+      }
+     },
      "version": "0.4"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Режим «Бомба»: точки А и Б, смена сторон после 6 раундов",
-      "Режим «Гонка оружия»",
-      "Новое оружие: «Искра», «Сокол» и «Шквал»",
+      "Режимы «Бомба» и «Гонка оружия»",
       "Дымовая и световая гранаты",
-      "Настоящие записи выстрелов и русская рация"
+      "Новые звуки"
      ],
-     "title": "Бомба и настоящие звуки",
+     "title": "Бомба",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Modi „Bombe“ und „Waffenrennen“",
+        "Rauch- und Blendgranate",
+        "Neue Sounds"
+       ],
+       "title": "Bombe"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Bomb and Gun race modes",
+        "Smoke and flash grenades",
+        "New sounds"
+       ],
+       "title": "Bomb"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "「爆弾」と「武器レース」モード",
+        "スモークとフラッシュ",
+        "新しい音"
+       ],
+       "title": "爆弾"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "폭탄 모드와 무기 레이스 모드",
+        "연막탄과 섬광탄",
+        "새로운 소리"
+       ],
+       "title": "폭탄"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "«Bomba» va «Qurol poygasi» rejimlari",
+        "Tutunli va yorugʻlik granatalari",
+        "Yangi ovozlar"
+       ],
+       "title": "Bomba"
+      }
+     },
      "version": "0.3"
-    },
-    {
-     "date": "31 декабря 2026",
-     "items": [
-      "Бесконечный запас патронов в командном бою",
-      "Новый прицел у «Стража»",
-      "Исправлена стрельба из прицела"
-     ],
-     "title": "Прицел и патроны",
-     "version": "0.2"
     }
    ],
    "parts": [
     {
-     "sha256": "522fd1fba4580045af7c2d192b6e0f658f2b8eed58a5149a6edf63cd69652924",
-     "size": 40052196,
-     "url": "game-engine.zip"
+     "sha256": "235892b7d44c1fb63f88cde1ecc710439ba94e95b850daa9be7ba7e66767bcf6",
+     "size": 40003061,
+     "url": "qaltis-engine.zip"
     },
     {
-     "sha256": "828338ba6f23e1db8dd1ea1a998caddc8939dfe643282a3ae19a37fc2e3bda1e",
+     "sha256": "f9cc5c150a7f073f35c12bb2dd51d8aff3d42b620af237f90b035d306fc2ed6d",
      "size": 39392587,
-     "url": "beta-23-1.zip"
+     "url": "beta-24-1.zip"
     },
     {
      "sha256": "dacf8d4a9c7131f6868ee6a41013b5e8c045d8934197b362d33328fe74d87c14",
      "size": 27507195,
-     "url": "beta-23-2.zip"
+     "url": "beta-24-2.zip"
     },
     {
      "sha256": "2585d6826eec38c0668e50e6f754ae1d7db41687fe03b1df44cd5b984937cec5",
      "size": 25733723,
-     "url": "beta-23-3.zip"
+     "url": "beta-24-3.zip"
     },
     {
      "sha256": "52a0afc17f256ba5a2d7cd7d02310186a77ee30bb53a4ab7e362f00e2d9b2445",
      "size": 30754981,
-     "url": "beta-23-4.zip"
+     "url": "beta-24-4.zip"
     },
     {
      "sha256": "0b08aaba1d15e4ee2b0f78f9b2ac7b1d18550fb7f3f93c0d32119c53e53deb46",
      "size": 31355576,
-     "url": "beta-23-5.zip"
+     "url": "beta-24-5.zip"
     },
     {
      "sha256": "f9bc9946301c12dd5cd525fd00852b9cfc2ee59b396cf8f73cefb8cc0944dbb0",
      "size": 43475234,
-     "url": "beta-23-6.zip"
+     "url": "beta-24-6.zip"
     },
     {
      "sha256": "9ddc55dbf174f3c55827635d47592721f1068fc8f89156192b004b4c48ced31a",
      "size": 30828886,
-     "url": "beta-23-7.zip"
+     "url": "beta-24-7.zip"
     },
     {
      "sha256": "fcaf718535df4bf0f07a9b4136e1462d2fe987d472c521fdce6c9774047fc2e3",
      "size": 36618021,
-     "url": "beta-23-8.zip"
+     "url": "beta-24-8.zip"
     },
     {
-     "sha256": "f4a32366150a52a00962ee01213dc1371986eef27350221a974fabed12ff0c28",
-     "size": 38715066,
-     "url": "beta-23-9.zip"
+     "sha256": "c0e01437ce7257d6e2dfef5abc50da3c651ae285ea1783fb3e25a4e4a8594ce0",
+     "size": 38581415,
+     "url": "beta-24-9.zip"
     },
     {
-     "sha256": "55afd90510ea8d77d03f75b18babdf6f356fb18a698544c01e52f30ef4bd4631",
-     "size": 39910145,
-     "url": "beta-23-10.zip"
+     "sha256": "4ce09b6c6bbefea0cb8b43d4608fe8a5e196b7f3a62f235435158536520b6246",
+     "size": 40016555,
+     "url": "beta-24-10.zip"
     },
     {
-     "sha256": "56fe73d049e335cf4472a2679653eb5c00fa82beadb40b69d721e595d7657541",
-     "size": 2874632,
-     "url": "beta-23-11.zip"
+     "sha256": "0c891a76b16ae0dcf83c88e19d998a7bc618d06e881a5f8420bb949c695df041",
+     "size": 2964430,
+     "url": "beta-24-11.zip"
     }
    ],
-   "size": 387218242,
-   "version": "0.15 бета 7"
+   "size": 387231664,
+   "version": "0.15 бета 8"
   }
  ],
  "games": [
@@ -369,111 +1132,415 @@
      "date": "1 января 2027",
      "items": [
       "Вход через Google или почту",
-      "У каждого игрока свой ID и ник, который никто не повторит",
-      "Очки, звание и достижения хранятся в аккаунте",
-      "Можно играть и без аккаунта"
+      "Свой ID и ник",
+      "Звание и достижения в аккаунте"
      ],
      "title": "Аккаунты",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Anmeldung mit Google oder E-Mail",
+        "Eigene ID und Nick",
+        "Rang und Erfolge im Konto"
+       ],
+       "title": "Konten"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "Sign in with Google or email",
+        "Your own ID and nickname",
+        "Rank and achievements in the account"
+       ],
+       "title": "Accounts"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "Googleかメールでログイン",
+        "自分のIDと名前",
+        "階級と実績をアカウントに保存"
+       ],
+       "title": "アカウント"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "Google 또는 이메일 로그인",
+        "나만의 ID와 닉네임",
+        "계급과 업적을 계정에 저장"
+       ],
+       "title": "계정"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Google yoki pochta orqali kirish",
+        "Oʻz ID va nikingiz",
+        "Unvon va yutuqlar akkauntda"
+       ],
+       "title": "Akkauntlar"
+      }
+     },
      "version": "0.11"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Перед матчем можно выбрать сторону: «Щит» или «Жало»",
-      "Бомбу ставит только «Жало», спецназ всегда защищает",
-      "Режим с бомбой идёт до 16 побед, после 15 раундов команды меняются сторонами, 15:15 ничья",
-      "Если бомба стоит и защитники убиты, раунд заканчивается сразу",
-      "Проигравшим подряд платят больше, матчи стали ровнее",
-      "Защитники держат углы и зовут друг друга на помощь"
+      "Выбор стороны",
+      "Смена сторон после 15 раундов",
+      "Защитники держат углы"
      ],
-     "title": "Стороны и 16 побед",
+     "title": "Матч до 16 побед",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Seitenwahl",
+        "Seitenwechsel nach 15 Runden",
+        "Verteidiger halten Winkel"
+       ],
+       "title": "Match bis 16 Siege"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Side choice",
+        "Sides switch after 15 rounds",
+        "Defenders hold angles"
+       ],
+       "title": "First to 16 rounds"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "陣営の選択",
+        "15ラウンドで攻守交代",
+        "守備側が角を警戒"
+       ],
+       "title": "16勝先取の試合"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "진영 선택",
+        "15라운드 후 진영 교체",
+        "수비수가 모퉁이를 지킴"
+       ],
+       "title": "16승 선취 경기"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Tomonni tanlash",
+        "15 raunddan keyin tomon almashish",
+        "Himoyachilar burchaklarni qoʻriqlaydi"
+       ],
+       "title": "16 gʻalabagacha oʻyin"
+      }
+     },
      "version": "0.10"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Все 11 видов оружия сделаны заново по новым моделям",
-      "Нож теперь M9",
-      "В виде от первого лица настоящие руки бойца, перезарядку видно целиком",
-      "Прицеливаться можно через мушку и целик"
+      "Все 11 видов оружия сделаны заново",
+      "Новая перезарядка от первого лица"
      ],
-     "title": "Новое оружие",
+     "title": "Оружие",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Alle 11 Waffen neu gemacht",
+        "Neues Nachladen aus der Ich-Sicht"
+       ],
+       "title": "Waffen"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "All 11 weapons remade",
+        "New first-person reload"
+       ],
+       "title": "Weapons"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "全11種の武器を作り直し",
+        "一人称の新リロード"
+       ],
+       "title": "武器"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "무기 11종 모두 새로 제작",
+        "새 1인칭 재장전"
+       ],
+       "title": "무기"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "11 xil qurol qaytadan yasaldi",
+        "Birinchi shaxsdan yangi qayta oʻqlash"
+       ],
+       "title": "Qurol"
+      }
+     },
      "version": "0.9"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Бойцы двигаются мягко: пружинят, наклоняются на бегу, переступают на месте",
-      "Обе руки лежат на оружии, пальцы сжаты, при перезарядке рука тянется к магазину",
-      "При смерти тело падает по-настоящему, каждый раз по-разному",
-      "Оружие убитых выпадает на землю, его можно подобрать (E или кнопка на телефоне)"
+      "Новые движения и падение",
+      "Оружие убитых можно подобрать"
      ],
-     "title": "Живые бойцы",
+     "title": "Бойцы",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Neue Bewegungen und Stürze",
+        "Waffen Gefallener aufheben"
+       ],
+       "title": "Kämpfer"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "New movement and falls",
+        "Pick up dropped weapons"
+       ],
+       "title": "Soldiers"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "新しい動きと倒れ方",
+        "落ちた武器を拾える"
+       ],
+       "title": "兵士"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "새 움직임과 쓰러짐",
+        "떨어진 무기 줍기"
+       ],
+       "title": "병사"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Yangi harakatlar va yiqilish",
+        "Oʻlganlar qurolini olish mumkin"
+       ],
+       "title": "Jangchilar"
+      }
+     },
      "version": "0.8"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Карта сделана заново: старый город с базаром, крытыми проходами и площадями",
-      "Настоящие материалы: камень, глина, дерево, ткань",
-      "Свет в домах и тени на улицах просчитаны заранее, в помещениях стало видно",
-      "Навесы, окна, двери и фонари больше не висят в воздухе и не налезают друг на друга",
-      "Боты не застревают в углах"
+      "Карта сделана заново",
+      "Новые материалы и свет"
      ],
-     "title": "Новый Жарканд",
+     "title": "Жарканд",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Karte neu gebaut",
+        "Neue Materialien und neues Licht"
+       ],
+       "title": "Scharkand"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Map rebuilt",
+        "New materials and light"
+       ],
+       "title": "Zharkand"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "マップを作り直し",
+        "新しい質感と光"
+       ],
+       "title": "ジャルカンド"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "맵 새로 제작",
+        "새 재질과 빛"
+       ],
+       "title": "자르칸트"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Xarita qaytadan yasaldi",
+        "Yangi materiallar va yorugʻlik"
+       ],
+       "title": "Jarkand"
+      }
+     },
      "version": "0.7"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Игра «Рубеж» теперь называется «Жарканд», город жары",
-      "Лаунчер «Застава» стал «Чайхабом»",
-      "Звание, настройки и время в игре переезжают сами"
+      "Новый облик бойцов"
      ],
-     "title": "Новое имя: Жарканд",
-     "version": "0.6"
-    },
-    {
-     "date": "31 декабря 2026",
-     "items": [
-      "Обе команды получили новый облик: оперативники и наёмники",
-      "Бойцы держат каждое оружие двумя руками",
-      "Голубая метка над союзниками, чтобы не путать их с врагами"
-     ],
-     "title": "Новые бойцы",
+     "title": "Две команды",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Neues Aussehen der Kämpfer"
+       ],
+       "title": "Zwei Teams"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "New look of the soldiers"
+       ],
+       "title": "Two teams"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "兵士の新しい見た目"
+       ],
+       "title": "2つのチーム"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "병사의 새 외형"
+       ],
+       "title": "두 팀"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Jangchilarning yangi koʻrinishi"
+       ],
+       "title": "Ikki jamoa"
+      }
+     },
      "version": "0.5"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Обновления теперь ставятся сами",
-      "Звание и достижения видны в профиле лаунчера",
-      "Настройки и очки из старого Rubezh.exe сохраняются"
+      "Обновления ставятся сами"
      ],
-     "title": "Игра переехала в лаунчер",
+     "title": "Лаунчер",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Updates installieren sich selbst"
+       ],
+       "title": "Launcher"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Updates install by themselves"
+       ],
+       "title": "Launcher"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "更新は自動"
+       ],
+       "title": "ランチャー"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "자동 업데이트"
+       ],
+       "title": "런처"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Yangilanishlar oʻzi oʻrnatiladi"
+       ],
+       "title": "Launcher"
+      }
+     },
      "version": "0.4"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Режим «Бомба»: точки А и Б, смена сторон после 6 раундов",
-      "Режим «Гонка оружия»",
-      "Новое оружие: «Искра», «Сокол» и «Шквал»",
+      "Режимы «Бомба» и «Гонка оружия»",
       "Дымовая и световая гранаты",
-      "Настоящие записи выстрелов и русская рация"
+      "Новые звуки"
      ],
-     "title": "Бомба и настоящие звуки",
+     "title": "Бомба",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Modi „Bombe“ und „Waffenrennen“",
+        "Rauch- und Blendgranate",
+        "Neue Sounds"
+       ],
+       "title": "Bombe"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Bomb and Gun race modes",
+        "Smoke and flash grenades",
+        "New sounds"
+       ],
+       "title": "Bomb"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "「爆弾」と「武器レース」モード",
+        "スモークとフラッシュ",
+        "新しい音"
+       ],
+       "title": "爆弾"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "폭탄 모드와 무기 레이스 모드",
+        "연막탄과 섬광탄",
+        "새로운 소리"
+       ],
+       "title": "폭탄"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "«Bomba» va «Qurol poygasi» rejimlari",
+        "Tutunli va yorugʻlik granatalari",
+        "Yangi ovozlar"
+       ],
+       "title": "Bomba"
+      }
+     },
      "version": "0.3"
-    },
-    {
-     "date": "31 декабря 2026",
-     "items": [
-      "Бесконечный запас патронов в командном бою",
-      "Новый прицел у «Стража»",
-      "Исправлена стрельба из прицела"
-     ],
-     "title": "Прицел и патроны",
-     "version": "0.2"
     }
    ],
    "sha256": "feb44662a13c025d0d2e0eae8b4d7ec2ebcc1063a6534317b0e4b1fde192f4f6",
@@ -483,11 +1550,11 @@
   }
  ],
  "launcher": {
-  "build": 11,
-  "sha256": "104fadb8b204e1f4a84ca4ad1fcf3a526f6906754122b7e35aa66e0588662c61",
-  "size": 9990656,
+  "build": 12,
+  "sha256": "aebfe1e3bbd3c319320679f7b5ebe787ed20894d582fc6b82c62359c5101bf27",
+  "size": 10030592,
   "url": "Chayhub.exe",
-  "version": "1.10"
+  "version": "1.11"
  },
  "native": [
   {
@@ -500,55 +1567,54 @@
     {
      "date": "1 января 2027",
      "items": [
-      "Шесть языков: русский, узбекский, английский, немецкий, японский и корейский",
-      "Друзья: добавьте по нику или ID и смотрите, кто сейчас играет",
-      "Игру можно установить и удалить прямо из библиотеки",
-      "Чайхаб 1.8 стал легче: старая версия 0.11 убрана"
+      "Шесть языков",
+      "Друзья по нику или ID",
+      "Установка и удаление из библиотеки"
      ],
      "title": "Языки и друзья",
      "tr": {
       "de": {
+       "date": "1. Januar 2027",
        "items": [
-        "Sechs Sprachen: Russisch, Usbekisch, Englisch, Deutsch, Japanisch und Koreanisch",
-        "Freunde: per Nick oder ID hinzufügen und sehen, wer spielt",
-        "Spiel direkt in der Bibliothek installieren und entfernen",
-        "Chayhub 1.8 ist schlanker: Die alte Version 0.11 ist weg"
+        "Sechs Sprachen",
+        "Freunde per Nick oder ID",
+        "Installieren und Entfernen in der Bibliothek"
        ],
        "title": "Sprachen und Freunde"
       },
       "en": {
+       "date": "January 1, 2027",
        "items": [
-        "Six languages: Russian, Uzbek, English, German, Japanese and Korean",
-        "Friends: add them by nickname or ID and see who is playing",
-        "Install and remove the game right from the library",
-        "Chayhub 1.8 is lighter: the old 0.11 version is gone"
+        "Six languages",
+        "Friends by nickname or ID",
+        "Install and remove from the library"
        ],
        "title": "Languages and friends"
       },
       "ja": {
+       "date": "2027年1月1日",
        "items": [
-        "6言語に対応：ロシア語、ウズベク語、英語、ドイツ語、日本語、韓国語",
-        "フレンド：名前かIDで追加して、プレイ中か確認",
-        "ライブラリから直接インストール・削除",
-        "Chayhub 1.8が軽量に：旧版0.11を削除"
+        "6言語",
+        "名前かIDで友達追加",
+        "ライブラリから導入と削除"
        ],
        "title": "言語とフレンド"
       },
       "ko": {
+       "date": "2027년 1월 1일",
        "items": [
-        "여섯 언어: 러시아어, 우즈베크어, 영어, 독일어, 일본어, 한국어",
-        "친구: 닉네임이나 ID로 추가하고 누가 플레이 중인지 확인",
-        "라이브러리에서 바로 설치하고 삭제",
-        "Chayhub 1.8이 가벼워졌습니다: 예전 0.11 버전 제거"
+        "6개 언어",
+        "닉네임이나 ID로 친구 추가",
+        "라이브러리에서 설치와 삭제"
        ],
        "title": "언어와 친구"
       },
       "uz": {
+       "date": "2027-yil 1-yanvar",
        "items": [
-        "Olti til: rus, oʻzbek, ingliz, nemis, yapon va koreys",
-        "Doʻstlar: nik yoki ID orqali qoʻshing va kim oʻynayotganini koʻring",
-        "Oʻyinni kutubxonadan oʻrnatish va oʻchirish mumkin",
-        "Chayhub 1.8 yengillashdi: eski 0.11 versiyasi olib tashlandi"
+        "Oltita til",
+        "Nik yoki ID boʻyicha doʻstlar",
+        "Kutubxonadan oʻrnatish va oʻchirish"
        ],
        "title": "Tillar va doʻstlar"
       }
@@ -558,142 +1624,542 @@
     {
      "date": "1 января 2027",
      "items": [
-      "Новое имя игры: Qaltis. Жарканд остался первой картой",
-      "Новое главное меню и инвентарь: всё оружие можно осмотреть и дать бойцу",
-      "Всё оружие сделано заново, руки в перчатках держат каждое по его форме",
-      "Объёмный дым: пули делают в нём дыры, граната раздувает",
-      "Три силы броска гранаты и режим «Раскидка» с 19 бросками",
-      "Рация: бойцы слушаются приказов. Есть и чат на Y",
-      "G выбрасывает оружие, 5 выбрасывает бомбу, F осматривает оружие",
-      "Любую клавишу можно поменять или отключить, подходят кнопки мыши",
-      "Приближение только у снайперских винтовок",
-      "Карта подробнее: вывески, провода, трещины, гильзы",
-      "Чайхаб 1.7: тег клана до 10 знаков"
+      "Новое имя игры",
+      "Новое меню и инвентарь",
+      "Объёмный дым",
+      "Рация и чат",
+      "Любую клавишу можно поменять"
      ],
-     "title": "Игра теперь называется Qaltis",
+     "title": "Qaltis",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Neuer Name des Spiels",
+        "Neues Menü und Inventar",
+        "Volumetrischer Rauch",
+        "Funk und Chat",
+        "Jede Taste ist änderbar"
+       ],
+       "title": "Qaltis"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "New game name",
+        "New menu and inventory",
+        "Volumetric smoke",
+        "Radio and chat",
+        "Every key can be changed"
+       ],
+       "title": "Qaltis"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "ゲームの新しい名前",
+        "新しいメニューと持ち物",
+        "立体的な煙",
+        "無線とチャット",
+        "すべてのキーを変更可能"
+       ],
+       "title": "Qaltis"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "게임의 새 이름",
+        "새 메뉴와 인벤토리",
+        "입체 연기",
+        "무전과 채팅",
+        "모든 키 변경 가능"
+       ],
+       "title": "Qaltis"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Oʻyinning yangi nomi",
+        "Yangi menyu va inventar",
+        "Hajmli tutun",
+        "Ratsiya va chat",
+        "Istalgan tugmani oʻzgartirish mumkin"
+       ],
+       "title": "Qaltis"
+      }
+     },
      "version": "0.13"
     },
     {
      "date": "1 января 2027",
      "items": [
-      "Игра переписана на Godot: новый свет, тени и материалы",
-      "Бойцы ходят и бегают по записям движений настоящих людей",
-      "Новое меню, закупка, настройки и выбор стороны",
-      "Четыре уровня качества: от слабых ноутбуков до мощных компьютеров",
-      "У пистолетов и дробовика больше нет прицеливания"
+      "Новый свет, тени и материалы",
+      "Новые движения бойцов",
+      "Четыре уровня качества"
      ],
      "title": "Новый движок",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Neues Licht, neue Schatten und Materialien",
+        "Neue Bewegungen der Kämpfer",
+        "Vier Qualitätsstufen"
+       ],
+       "title": "Neue Engine"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "New light, shadows and materials",
+        "New soldier movement",
+        "Four quality levels"
+       ],
+       "title": "New engine"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "光、影、質感を一新",
+        "兵士の新モーション",
+        "画質は4段階"
+       ],
+       "title": "新エンジン"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "새로운 빛, 그림자, 재질",
+        "병사의 새 움직임",
+        "네 가지 화질"
+       ],
+       "title": "새 엔진"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Yangi yorugʻlik, soya va materiallar",
+        "Jangchilarning yangi harakatlari",
+        "Toʻrtta sifat darajasi"
+       ],
+       "title": "Yangi dvigatel"
+      }
+     },
      "version": "0.12"
     },
     {
      "date": "1 января 2027",
      "items": [
       "Вход через Google или почту",
-      "У каждого игрока свой ID и ник, который никто не повторит",
-      "Очки, звание и достижения хранятся в аккаунте",
-      "Можно играть и без аккаунта"
+      "Свой ID и ник",
+      "Звание и достижения в аккаунте"
      ],
      "title": "Аккаунты",
+     "tr": {
+      "de": {
+       "date": "1. Januar 2027",
+       "items": [
+        "Anmeldung mit Google oder E-Mail",
+        "Eigene ID und Nick",
+        "Rang und Erfolge im Konto"
+       ],
+       "title": "Konten"
+      },
+      "en": {
+       "date": "January 1, 2027",
+       "items": [
+        "Sign in with Google or email",
+        "Your own ID and nickname",
+        "Rank and achievements in the account"
+       ],
+       "title": "Accounts"
+      },
+      "ja": {
+       "date": "2027年1月1日",
+       "items": [
+        "Googleかメールでログイン",
+        "自分のIDと名前",
+        "階級と実績をアカウントに保存"
+       ],
+       "title": "アカウント"
+      },
+      "ko": {
+       "date": "2027년 1월 1일",
+       "items": [
+        "Google 또는 이메일 로그인",
+        "나만의 ID와 닉네임",
+        "계급과 업적을 계정에 저장"
+       ],
+       "title": "계정"
+      },
+      "uz": {
+       "date": "2027-yil 1-yanvar",
+       "items": [
+        "Google yoki pochta orqali kirish",
+        "Oʻz ID va nikingiz",
+        "Unvon va yutuqlar akkauntda"
+       ],
+       "title": "Akkauntlar"
+      }
+     },
      "version": "0.11"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Перед матчем можно выбрать сторону: «Щит» или «Жало»",
-      "Бомбу ставит только «Жало», спецназ всегда защищает",
-      "Режим с бомбой идёт до 16 побед, после 15 раундов команды меняются сторонами, 15:15 ничья",
-      "Если бомба стоит и защитники убиты, раунд заканчивается сразу",
-      "Проигравшим подряд платят больше, матчи стали ровнее",
-      "Защитники держат углы и зовут друг друга на помощь"
+      "Выбор стороны",
+      "Смена сторон после 15 раундов",
+      "Защитники держат углы"
      ],
-     "title": "Стороны и 16 побед",
+     "title": "Матч до 16 побед",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Seitenwahl",
+        "Seitenwechsel nach 15 Runden",
+        "Verteidiger halten Winkel"
+       ],
+       "title": "Match bis 16 Siege"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Side choice",
+        "Sides switch after 15 rounds",
+        "Defenders hold angles"
+       ],
+       "title": "First to 16 rounds"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "陣営の選択",
+        "15ラウンドで攻守交代",
+        "守備側が角を警戒"
+       ],
+       "title": "16勝先取の試合"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "진영 선택",
+        "15라운드 후 진영 교체",
+        "수비수가 모퉁이를 지킴"
+       ],
+       "title": "16승 선취 경기"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Tomonni tanlash",
+        "15 raunddan keyin tomon almashish",
+        "Himoyachilar burchaklarni qoʻriqlaydi"
+       ],
+       "title": "16 gʻalabagacha oʻyin"
+      }
+     },
      "version": "0.10"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Все 11 видов оружия сделаны заново по новым моделям",
-      "Нож теперь M9",
-      "В виде от первого лица настоящие руки бойца, перезарядку видно целиком",
-      "Прицеливаться можно через мушку и целик"
+      "Все 11 видов оружия сделаны заново",
+      "Новая перезарядка от первого лица"
      ],
-     "title": "Новое оружие",
+     "title": "Оружие",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Alle 11 Waffen neu gemacht",
+        "Neues Nachladen aus der Ich-Sicht"
+       ],
+       "title": "Waffen"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "All 11 weapons remade",
+        "New first-person reload"
+       ],
+       "title": "Weapons"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "全11種の武器を作り直し",
+        "一人称の新リロード"
+       ],
+       "title": "武器"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "무기 11종 모두 새로 제작",
+        "새 1인칭 재장전"
+       ],
+       "title": "무기"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "11 xil qurol qaytadan yasaldi",
+        "Birinchi shaxsdan yangi qayta oʻqlash"
+       ],
+       "title": "Qurol"
+      }
+     },
      "version": "0.9"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Бойцы двигаются мягко: пружинят, наклоняются на бегу, переступают на месте",
-      "Обе руки лежат на оружии, пальцы сжаты, при перезарядке рука тянется к магазину",
-      "При смерти тело падает по-настоящему, каждый раз по-разному",
-      "Оружие убитых выпадает на землю, его можно подобрать (E или кнопка на телефоне)"
+      "Новые движения и падение",
+      "Оружие убитых можно подобрать"
      ],
-     "title": "Живые бойцы",
+     "title": "Бойцы",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Neue Bewegungen und Stürze",
+        "Waffen Gefallener aufheben"
+       ],
+       "title": "Kämpfer"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "New movement and falls",
+        "Pick up dropped weapons"
+       ],
+       "title": "Soldiers"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "新しい動きと倒れ方",
+        "落ちた武器を拾える"
+       ],
+       "title": "兵士"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "새 움직임과 쓰러짐",
+        "떨어진 무기 줍기"
+       ],
+       "title": "병사"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Yangi harakatlar va yiqilish",
+        "Oʻlganlar qurolini olish mumkin"
+       ],
+       "title": "Jangchilar"
+      }
+     },
      "version": "0.8"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Карта сделана заново: старый город с базаром, крытыми проходами и площадями",
-      "Настоящие материалы: камень, глина, дерево, ткань",
-      "Свет в домах и тени на улицах просчитаны заранее, в помещениях стало видно",
-      "Навесы, окна, двери и фонари больше не висят в воздухе и не налезают друг на друга",
-      "Боты не застревают в углах"
+      "Карта сделана заново",
+      "Новые материалы и свет"
      ],
-     "title": "Новый Жарканд",
+     "title": "Жарканд",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Karte neu gebaut",
+        "Neue Materialien und neues Licht"
+       ],
+       "title": "Scharkand"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Map rebuilt",
+        "New materials and light"
+       ],
+       "title": "Zharkand"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "マップを作り直し",
+        "新しい質感と光"
+       ],
+       "title": "ジャルカンド"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "맵 새로 제작",
+        "새 재질과 빛"
+       ],
+       "title": "자르칸트"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Xarita qaytadan yasaldi",
+        "Yangi materiallar va yorugʻlik"
+       ],
+       "title": "Jarkand"
+      }
+     },
      "version": "0.7"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Игра «Рубеж» теперь называется «Жарканд», город жары",
-      "Лаунчер «Застава» стал «Чайхабом»",
-      "Звание, настройки и время в игре переезжают сами"
+      "Новый облик бойцов"
      ],
-     "title": "Новое имя: Жарканд",
-     "version": "0.6"
-    },
-    {
-     "date": "31 декабря 2026",
-     "items": [
-      "Обе команды получили новый облик: оперативники и наёмники",
-      "Бойцы держат каждое оружие двумя руками",
-      "Голубая метка над союзниками, чтобы не путать их с врагами"
-     ],
-     "title": "Новые бойцы",
+     "title": "Две команды",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Neues Aussehen der Kämpfer"
+       ],
+       "title": "Zwei Teams"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "New look of the soldiers"
+       ],
+       "title": "Two teams"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "兵士の新しい見た目"
+       ],
+       "title": "2つのチーム"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "병사의 새 외형"
+       ],
+       "title": "두 팀"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Jangchilarning yangi koʻrinishi"
+       ],
+       "title": "Ikki jamoa"
+      }
+     },
      "version": "0.5"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Обновления теперь ставятся сами",
-      "Звание и достижения видны в профиле лаунчера",
-      "Настройки и очки из старого Rubezh.exe сохраняются"
+      "Обновления ставятся сами"
      ],
-     "title": "Игра переехала в лаунчер",
+     "title": "Лаунчер",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Updates installieren sich selbst"
+       ],
+       "title": "Launcher"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Updates install by themselves"
+       ],
+       "title": "Launcher"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "更新は自動"
+       ],
+       "title": "ランチャー"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "자동 업데이트"
+       ],
+       "title": "런처"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "Yangilanishlar oʻzi oʻrnatiladi"
+       ],
+       "title": "Launcher"
+      }
+     },
      "version": "0.4"
     },
     {
      "date": "31 декабря 2026",
      "items": [
-      "Режим «Бомба»: точки А и Б, смена сторон после 6 раундов",
-      "Режим «Гонка оружия»",
-      "Новое оружие: «Искра», «Сокол» и «Шквал»",
+      "Режимы «Бомба» и «Гонка оружия»",
       "Дымовая и световая гранаты",
-      "Настоящие записи выстрелов и русская рация"
+      "Новые звуки"
      ],
-     "title": "Бомба и настоящие звуки",
+     "title": "Бомба",
+     "tr": {
+      "de": {
+       "date": "31. Dezember 2026",
+       "items": [
+        "Modi „Bombe“ und „Waffenrennen“",
+        "Rauch- und Blendgranate",
+        "Neue Sounds"
+       ],
+       "title": "Bombe"
+      },
+      "en": {
+       "date": "December 31, 2026",
+       "items": [
+        "Bomb and Gun race modes",
+        "Smoke and flash grenades",
+        "New sounds"
+       ],
+       "title": "Bomb"
+      },
+      "ja": {
+       "date": "2026年12月31日",
+       "items": [
+        "「爆弾」と「武器レース」モード",
+        "スモークとフラッシュ",
+        "新しい音"
+       ],
+       "title": "爆弾"
+      },
+      "ko": {
+       "date": "2026년 12월 31일",
+       "items": [
+        "폭탄 모드와 무기 레이스 모드",
+        "연막탄과 섬광탄",
+        "새로운 소리"
+       ],
+       "title": "폭탄"
+      },
+      "uz": {
+       "date": "2026-yil 31-dekabr",
+       "items": [
+        "«Bomba» va «Qurol poygasi» rejimlari",
+        "Tutunli va yorugʻlik granatalari",
+        "Yangi ovozlar"
+       ],
+       "title": "Bomba"
+      }
+     },
      "version": "0.3"
-    },
-    {
-     "date": "31 декабря 2026",
-     "items": [
-      "Бесконечный запас патронов в командном бою",
-      "Новый прицел у «Стража»",
-      "Исправлена стрельба из прицела"
-     ],
-     "title": "Прицел и патроны",
-     "version": "0.2"
     }
    ],
    "parts": [
