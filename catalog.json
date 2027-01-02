@@ -2,11 +2,86 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 28,
+   "build": 29,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "3 января 2027",
+     "items": [
+      "Кейс «Шёлковый путь» и 20 новых скинов",
+      "Ранги от глины до Эмира",
+      "Дуэль 1 на 1 на карте «Арена»",
+      "Новая перезарядка у всех стволов",
+      "Бойцы бросают гранаты и бьют ножом как живые",
+      "На картах больше деталей, проходы проверены"
+     ],
+     "title": "Кейс, ранги и дуэль",
+     "tr": {
+      "de": {
+       "date": "3. Januar 2027",
+       "items": [
+        "Kiste „Seidenstraße“ und 20 neue Skins",
+        "Ränge von Ton bis Emir",
+        "Duell 1 gegen 1 auf Arena",
+        "Neues Nachladen für alle Waffen",
+        "Kämpfer werfen und stechen wie echt",
+        "Mehr Details auf den Karten, Wege geprüft"
+       ],
+       "title": "Kiste, Ränge und Duell"
+      },
+      "en": {
+       "date": "January 3, 2027",
+       "items": [
+        "Silk Road Case and 20 new skins",
+        "Ranks from Clay to Emir",
+        "1v1 duel on Arena",
+        "New reloads for every gun",
+        "Soldiers throw and slash like real people",
+        "More detail on maps, every path checked"
+       ],
+       "title": "Case, ranks and duel"
+      },
+      "ja": {
+       "date": "2027年1月3日",
+       "items": [
+        "ケース「シルクロード」と新スキン20種",
+        "粘土からエミールまでのランク",
+        "アリーナで1対1デュエル",
+        "全武器のリロードを一新",
+        "兵士の投擲とナイフの動きが自然に",
+        "マップの細部を追加、通路を確認"
+       ],
+       "title": "ケース、ランク、デュエル"
+      },
+      "ko": {
+       "date": "2027년 1월 3일",
+       "items": [
+        "실크로드 케이스와 새 스킨 20종",
+        "점토부터 에미르까지 랭크",
+        "아레나에서 1대1 듀얼",
+        "모든 총의 새 재장전",
+        "병사의 투척과 칼 동작이 자연스러워짐",
+        "맵 디테일 추가, 통로 점검"
+       ],
+       "title": "케이스, 랭크, 듀얼"
+      },
+      "uz": {
+       "date": "2027-yil 3-yanvar",
+       "items": [
+        "«Ipak yoʻli» keysi va 20 ta yangi skin",
+        "Loydan Amirgacha darajalar",
+        "«Arena» xaritasida 1 ga 1 duel",
+        "Barcha qurollarda yangi oʻqlash",
+        "Jangchilar granata va pichoqni jonli ishlatadi",
+        "Xaritalarda koʻproq tafsilot, yoʻllar tekshirildi"
+       ],
+       "title": "Keys, darajalar va duel"
+      }
+     },
+     "version": "0.15 бета 13"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -1308,78 +1383,83 @@
      "url": "qaltis-engine.zip"
     },
     {
-     "sha256": "e980aae230cb9d674e85ca8cba4232146e5c7ef36a23f5bc78f70b207c4e9ae0",
-     "size": 44315248,
-     "url": "beta-28-1.zip"
+     "sha256": "0c015e6004b4d2d76c96806e4eb3980be9abb542560d226899ec7f1ba51f298b",
+     "size": 43873578,
+     "url": "beta-29-1.zip"
     },
     {
-     "sha256": "c05f3305a0f47c3bbe3f5de683763eee4bee1e3caf33d5b8d6c88c3aee13132f",
-     "size": 28132888,
-     "url": "beta-28-2.zip"
+     "sha256": "f34b4dbcd8c51743d5159a1e74ad4eb78cc4441be2cfc2634932ece95240b5bb",
+     "size": 29791911,
+     "url": "beta-29-2.zip"
     },
     {
-     "sha256": "9ea533b7e1b094601a68c5e2963e25c8265d783199d5450253d0608166ad6124",
-     "size": 22776675,
-     "url": "beta-28-3.zip"
+     "sha256": "0182f9be25f3994175fea6cd75d96a9ba6876a116cc3c60aa829c0b5021813c7",
+     "size": 22262885,
+     "url": "beta-29-3.zip"
     },
     {
-     "sha256": "f24c049eb201ea45b372b08b3b6f088a74dbb35f1b30b85bb9affc4b517003fc",
-     "size": 29226205,
-     "url": "beta-28-4.zip"
+     "sha256": "3a5af9fb62dca7fb6097672266e195978b24fc47f601ed0776e7f25e5f0592a7",
+     "size": 29225789,
+     "url": "beta-29-4.zip"
     },
     {
-     "sha256": "c6c025df90f28c59c7d66ff360a9d9dab961961d4d277febc5cfbb3055527b6c",
-     "size": 31602404,
-     "url": "beta-28-5.zip"
+     "sha256": "8a3420089d0a62820e83fa220e88694413674d05ea695eb0242d3d65ed956a10",
+     "size": 30185750,
+     "url": "beta-29-5.zip"
     },
     {
-     "sha256": "525a8a20b1bdefde280ac624865abfc41cedcf5bf68264c1f58dcbfc8003fe09",
-     "size": 30813151,
-     "url": "beta-28-6.zip"
+     "sha256": "46269931e0fa0b0f0f6046496b88f1432351248793eea003df6f935686729cf8",
+     "size": 27849534,
+     "url": "beta-29-6.zip"
     },
     {
-     "sha256": "1da426ff1893f667dbe2ecf588c710e0635795b0e85ddac57546c95d5dc38139",
-     "size": 32581733,
-     "url": "beta-28-7.zip"
+     "sha256": "1c638e93882a2fa4305edaae47d4bacc1214c4cd4d4f13b1855e6c0e67788a56",
+     "size": 30853130,
+     "url": "beta-29-7.zip"
     },
     {
-     "sha256": "51e66d367d1753b9b80e04f5ccca6a0844dd9179edd386ebfc9cf2672c593aac",
-     "size": 31064064,
-     "url": "beta-28-8.zip"
+     "sha256": "c7e3c4b1a173d61f4528fe39a55f12fa30234fdd9bf2b17b310b88e842bd8ecd",
+     "size": 31474027,
+     "url": "beta-29-8.zip"
     },
     {
-     "sha256": "69a43596367ffbf8b429d99dd39c01cd9c17bdff5f97d05a2ba073b0f68024c5",
-     "size": 42518522,
-     "url": "beta-28-9.zip"
+     "sha256": "d445db6472f761edeb81300159a771d542613020f3f536ea2d05fb2dc1442f93",
+     "size": 28691139,
+     "url": "beta-29-9.zip"
     },
     {
-     "sha256": "175d9f48ba5c698e6d0e11b0433a7f71d9dd1245ca8b276dca1787ce56d5cc52",
-     "size": 31724432,
-     "url": "beta-28-10.zip"
+     "sha256": "6413cd21301e9b178ad52752bc3d887dd3accf47bc8f358f9dcb251df3dd0e86",
+     "size": 46544919,
+     "url": "beta-29-10.zip"
     },
     {
-     "sha256": "a6e58b14718021627c8bb88d84fc1c178f5c1d1c821287e2566ed453865e04cd",
-     "size": 37210406,
-     "url": "beta-28-11.zip"
+     "sha256": "d28df1bd05e3b23d88c891e11b97c0bcb278dc76fc0f512614b73f1c9aabdd86",
+     "size": 30365189,
+     "url": "beta-29-11.zip"
     },
     {
-     "sha256": "d346b9e715c62ec88ad988aa654daf6247fd7715c2adaf0fe76cb2c19b1a02b8",
-     "size": 38584282,
-     "url": "beta-28-12.zip"
+     "sha256": "2939f7fbb13b22f06dede870b3570ef37da2b61ebfe22a7af7546aca3e20deef",
+     "size": 35101188,
+     "url": "beta-29-12.zip"
     },
     {
-     "sha256": "a672b54b4cd0a465518b354f3e4cbf1a16f87a143792a4033b5568deb0b8f97c",
-     "size": 40031859,
-     "url": "beta-28-13.zip"
+     "sha256": "e5cecfaea2faa345c3c892dd0eaf21f756326237876c3751d81fb81461cd3747",
+     "size": 38477776,
+     "url": "beta-29-13.zip"
     },
     {
-     "sha256": "1ded0282416fc499b25fa9acce7fd0ca3626bf15bf6ddc9760192213d13e17bc",
-     "size": 1739127,
-     "url": "beta-28-14.zip"
+     "sha256": "ac4acd753f7d99f9d03e721b5dd2367c9f87e660ecb7282197ccf48344de4094",
+     "size": 41197102,
+     "url": "beta-29-14.zip"
+    },
+    {
+     "sha256": "5c128d868acbc7219cade3f04545e48c9f3dfb6b2ba7355d294b11a224aec759",
+     "size": 13432073,
+     "url": "beta-29-15.zip"
     }
    ],
-   "size": 482324057,
-   "version": "0.15 бета 12"
+   "size": 519329051,
+   "version": "0.15 бета 13"
   }
  ],
  "games": [
@@ -1811,11 +1891,11 @@
   }
  ],
  "launcher": {
-  "build": 13,
-  "sha256": "c6c30a644220f95418cc103b23da6208c50f8e22ed17b50b56c05160e93ff5a5",
-  "size": 10184704,
+  "build": 14,
+  "sha256": "ca7103d23c5a545b0f48f5dda39324799dc9ebbecef9ae1b16b2539aae0cdab9",
+  "size": 10291200,
   "url": "Chayhub.exe",
-  "version": "1.12"
+  "version": "1.13"
  },
  "native": [
   {
