@@ -2,11 +2,74 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 24,
+   "build": 25,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "2 января 2027",
+     "items": [
+      "Восемь новых стволов",
+      "«Сокол» из металла",
+      "Шесть ножей M9",
+      "Новые значки в ленте убийств"
+     ],
+     "title": "Новое оружие",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Acht neue Waffen",
+        "„Sokol“ aus Metall",
+        "Sechs M9-Messer",
+        "Neue Symbole im Killfeed"
+       ],
+       "title": "Neue Waffen"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Eight new guns",
+        "Sokol in metal",
+        "Six M9 knives",
+        "New kill feed icons"
+       ],
+       "title": "New weapons"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "新しい銃8種",
+        "金属製の「ソコル」",
+        "M9ナイフ6種",
+        "キルログの新アイコン"
+       ],
+       "title": "新しい武器"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "새 총 8종",
+        "금속으로 만든 소콜",
+        "M9 칼 6종",
+        "킬 로그 새 아이콘"
+       ],
+       "title": "새 무기"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "Sakkizta yangi qurol",
+        "Metalldan yasalgan «Sokol»",
+        "Oltita M9 pichogʻi",
+        "Oʻldirishlar tasmasida yangi belgilar"
+       ],
+       "title": "Yangi qurollar"
+      }
+     },
+     "version": "0.15 бета 9"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -1062,63 +1125,73 @@
      "url": "qaltis-engine.zip"
     },
     {
-     "sha256": "f9cc5c150a7f073f35c12bb2dd51d8aff3d42b620af237f90b035d306fc2ed6d",
-     "size": 39392587,
-     "url": "beta-24-1.zip"
+     "sha256": "b834f011ad003512c73c31cbfba4de8ad49aee23cd751ccc2197e0017a167e7c",
+     "size": 44321284,
+     "url": "beta-25-1.zip"
     },
     {
-     "sha256": "dacf8d4a9c7131f6868ee6a41013b5e8c045d8934197b362d33328fe74d87c14",
-     "size": 27507195,
-     "url": "beta-24-2.zip"
+     "sha256": "2b3edb2eb50754c75d82479f72b7248d9a83075163b5a405791797cdb57d93bf",
+     "size": 29224618,
+     "url": "beta-25-2.zip"
     },
     {
-     "sha256": "2585d6826eec38c0668e50e6f754ae1d7db41687fe03b1df44cd5b984937cec5",
-     "size": 25733723,
-     "url": "beta-24-3.zip"
+     "sha256": "8b65213d0312c7a7a0992cc9e3f7a0702936c2e490584716bd2bc5e3ebf8de96",
+     "size": 25227125,
+     "url": "beta-25-3.zip"
     },
     {
-     "sha256": "52a0afc17f256ba5a2d7cd7d02310186a77ee30bb53a4ab7e362f00e2d9b2445",
-     "size": 30754981,
-     "url": "beta-24-4.zip"
+     "sha256": "8b382c8937a27a9955b4f36c259e7a5fdea622354ba3f309b99d3cfb4da8cd57",
+     "size": 35883517,
+     "url": "beta-25-4.zip"
     },
     {
-     "sha256": "0b08aaba1d15e4ee2b0f78f9b2ac7b1d18550fb7f3f93c0d32119c53e53deb46",
-     "size": 31355576,
-     "url": "beta-24-5.zip"
+     "sha256": "bd98be4e59b827967ca365509eefe08c2900496798f62b21f99c5ef80087aa78",
+     "size": 45172858,
+     "url": "beta-25-5.zip"
     },
     {
-     "sha256": "f9bc9946301c12dd5cd525fd00852b9cfc2ee59b396cf8f73cefb8cc0944dbb0",
-     "size": 43475234,
-     "url": "beta-24-6.zip"
+     "sha256": "19d441c4d7b9447859aa08adb48ba62247e65bd2c4973a539c32140c94150cab",
+     "size": 42340064,
+     "url": "beta-25-6.zip"
     },
     {
-     "sha256": "9ddc55dbf174f3c55827635d47592721f1068fc8f89156192b004b4c48ced31a",
-     "size": 30828886,
-     "url": "beta-24-7.zip"
+     "sha256": "4e922d075c7b2e65f399247ef957e99d5bb7d4f6086b930cd1232445cfee328f",
+     "size": 36912634,
+     "url": "beta-25-7.zip"
     },
     {
-     "sha256": "fcaf718535df4bf0f07a9b4136e1462d2fe987d472c521fdce6c9774047fc2e3",
-     "size": 36618021,
-     "url": "beta-24-8.zip"
+     "sha256": "89104dd1f13154e879d6a4c7d1be8d412f0e64b592c190fb5d37a307082ace72",
+     "size": 42510699,
+     "url": "beta-25-8.zip"
     },
     {
-     "sha256": "c0e01437ce7257d6e2dfef5abc50da3c651ae285ea1783fb3e25a4e4a8594ce0",
-     "size": 38581415,
-     "url": "beta-24-9.zip"
+     "sha256": "d23111af0506cd28a71290af4e1d47fdb79421a7ddff1adc36f8391fef6d4a8a",
+     "size": 31251900,
+     "url": "beta-25-9.zip"
     },
     {
-     "sha256": "4ce09b6c6bbefea0cb8b43d4608fe8a5e196b7f3a62f235435158536520b6246",
-     "size": 40016555,
-     "url": "beta-24-10.zip"
+     "sha256": "7d9a05b1b6c1019830b351126be75af6f5ec3dfc38f175e2a87e6e5bc23fcfe2",
+     "size": 34385652,
+     "url": "beta-25-10.zip"
     },
     {
-     "sha256": "0c891a76b16ae0dcf83c88e19d998a7bc618d06e881a5f8420bb949c695df041",
-     "size": 2964430,
-     "url": "beta-24-11.zip"
+     "sha256": "72f1ad4cae8589147d09bc35fb39e16fd54b79b1e528373257576a3f655fa7cc",
+     "size": 38290825,
+     "url": "beta-25-11.zip"
+    },
+    {
+     "sha256": "91b794cc47f31cb602a2888dd49fc685609f6169676f6188be5028377b30c446",
+     "size": 41317947,
+     "url": "beta-25-12.zip"
+    },
+    {
+     "sha256": "2a6454c37876c6e8e91767a0cd34afbc7b58b9d043f38e9ad40f4c5d5a61207a",
+     "size": 11465645,
+     "url": "beta-25-13.zip"
     }
    ],
-   "size": 387231664,
-   "version": "0.15 бета 8"
+   "size": 498307829,
+   "version": "0.15 бета 9"
   }
  ],
  "games": [
@@ -1550,11 +1623,11 @@
   }
  ],
  "launcher": {
-  "build": 12,
-  "sha256": "aebfe1e3bbd3c319320679f7b5ebe787ed20894d582fc6b82c62359c5101bf27",
-  "size": 10030592,
+  "build": 13,
+  "sha256": "c6c30a644220f95418cc103b23da6208c50f8e22ed17b50b56c05160e93ff5a5",
+  "size": 10184704,
   "url": "Chayhub.exe",
-  "version": "1.11"
+  "version": "1.12"
  },
  "native": [
   {
