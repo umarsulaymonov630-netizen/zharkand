@@ -2,11 +2,62 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 27,
+   "build": 28,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "2 января 2027",
+     "items": [
+      "M9 и новое оружие берутся в руки без зависаний",
+      "Игра занимает меньше памяти видеокарты"
+     ],
+     "title": "Меньше тормозов",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "M9 und neue Waffen werden ohne Ruckler gezogen",
+        "Das Spiel braucht weniger Grafikspeicher"
+       ],
+       "title": "Weniger Ruckler"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "M9 and new weapons now draw without freezing",
+        "The game uses less video memory"
+       ],
+       "title": "Smoother play"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "M9と新しい武器を構えるときの引っかかりを解消",
+        "ビデオメモリの使用量を削減"
+       ],
+       "title": "より滑らかに"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "M9와 새 무기를 꺼낼 때 멈춤 해결",
+        "비디오 메모리 사용량 감소"
+       ],
+       "title": "더 부드럽게"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "M9 va yangi qurollar qotishsiz qo‘lga olinadi",
+        "O‘yin videokarta xotirasini kamroq egallaydi"
+       ],
+       "title": "Qotishlar kamaydi"
+      }
+     },
+     "version": "0.15 бета 12"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -1257,73 +1308,78 @@
      "url": "qaltis-engine.zip"
     },
     {
-     "sha256": "95f94f1595d940ec0bd8c6ab143350555a995955b7d36c98e6b9453023ca1905",
+     "sha256": "e980aae230cb9d674e85ca8cba4232146e5c7ef36a23f5bc78f70b207c4e9ae0",
      "size": 44315248,
-     "url": "beta-27-1.zip"
+     "url": "beta-28-1.zip"
     },
     {
-     "sha256": "e8cd0e908b43ca951aa15708fd70b5cb54a79e3cb09131cefec0fc21af0b5e9e",
-     "size": 29300209,
-     "url": "beta-27-2.zip"
+     "sha256": "c05f3305a0f47c3bbe3f5de683763eee4bee1e3caf33d5b8d6c88c3aee13132f",
+     "size": 28132888,
+     "url": "beta-28-2.zip"
     },
     {
-     "sha256": "8e0e0b9c8de43f18f3566e41f535e7ccfe8708bc4e3b50707ee6a7486036b813",
-     "size": 25169128,
-     "url": "beta-27-3.zip"
+     "sha256": "9ea533b7e1b094601a68c5e2963e25c8265d783199d5450253d0608166ad6124",
+     "size": 22776675,
+     "url": "beta-28-3.zip"
     },
     {
-     "sha256": "860db3a9f3913f0fdf51fd2577379e8537ce65ef5e665727e49e9f964af36c71",
-     "size": 35858617,
-     "url": "beta-27-4.zip"
+     "sha256": "f24c049eb201ea45b372b08b3b6f088a74dbb35f1b30b85bb9affc4b517003fc",
+     "size": 29226205,
+     "url": "beta-28-4.zip"
     },
     {
-     "sha256": "fc81367c608d29f9dc479f3d6116242ca2bb31f1d917477705d145a7ac29fcb7",
-     "size": 45255568,
-     "url": "beta-27-5.zip"
+     "sha256": "c6c025df90f28c59c7d66ff360a9d9dab961961d4d277febc5cfbb3055527b6c",
+     "size": 31602404,
+     "url": "beta-28-5.zip"
     },
     {
-     "sha256": "cdcae0b0f13f490e5f4e203a1a0c9b97d4ee4c6df110c449d09660a8dd5fc0c9",
-     "size": 42336863,
-     "url": "beta-27-6.zip"
+     "sha256": "525a8a20b1bdefde280ac624865abfc41cedcf5bf68264c1f58dcbfc8003fe09",
+     "size": 30813151,
+     "url": "beta-28-6.zip"
     },
     {
-     "sha256": "5454df37b7473d6ada4302a1e0f39c997000f29bf98212146d9ead012843d424",
-     "size": 36847888,
-     "url": "beta-27-7.zip"
+     "sha256": "1da426ff1893f667dbe2ecf588c710e0635795b0e85ddac57546c95d5dc38139",
+     "size": 32581733,
+     "url": "beta-28-7.zip"
     },
     {
-     "sha256": "556abf72ac6b45d5005cf510d07928f08e6297a14c720b902ca23e3177058dc1",
-     "size": 43113810,
-     "url": "beta-27-8.zip"
+     "sha256": "51e66d367d1753b9b80e04f5ccca6a0844dd9179edd386ebfc9cf2672c593aac",
+     "size": 31064064,
+     "url": "beta-28-8.zip"
     },
     {
-     "sha256": "47801b3fcd09b1295d03bb939feafb5dbf864255e6508132e6d67a29b466e1a1",
-     "size": 33061192,
-     "url": "beta-27-9.zip"
+     "sha256": "69a43596367ffbf8b429d99dd39c01cd9c17bdff5f97d05a2ba073b0f68024c5",
+     "size": 42518522,
+     "url": "beta-28-9.zip"
     },
     {
-     "sha256": "2dd1ad500ff77c666c8b52537a4e0fbc1f7644b97660180444e9328683e033c4",
-     "size": 33383948,
-     "url": "beta-27-10.zip"
+     "sha256": "175d9f48ba5c698e6d0e11b0433a7f71d9dd1245ca8b276dca1787ce56d5cc52",
+     "size": 31724432,
+     "url": "beta-28-10.zip"
     },
     {
-     "sha256": "228381d21b201099fe70f2830cd9116f2b2f661f400d74f077ff634972b5d244",
-     "size": 37458960,
-     "url": "beta-27-11.zip"
+     "sha256": "a6e58b14718021627c8bb88d84fc1c178f5c1d1c821287e2566ed453865e04cd",
+     "size": 37210406,
+     "url": "beta-28-11.zip"
     },
     {
-     "sha256": "3c3efe96005a67270ca384cd743fa1f92b4f2339bdd0089b5dc04a9049aef2be",
-     "size": 41921370,
-     "url": "beta-27-12.zip"
+     "sha256": "d346b9e715c62ec88ad988aa654daf6247fd7715c2adaf0fe76cb2c19b1a02b8",
+     "size": 38584282,
+     "url": "beta-28-12.zip"
     },
     {
-     "sha256": "447155e6ddaff0adcf6273a0944512956da665cb7184a794daeb3c3a85ca6eec",
-     "size": 16777356,
-     "url": "beta-27-13.zip"
+     "sha256": "a672b54b4cd0a465518b354f3e4cbf1a16f87a143792a4033b5568deb0b8f97c",
+     "size": 40031859,
+     "url": "beta-28-13.zip"
+    },
+    {
+     "sha256": "1ded0282416fc499b25fa9acce7fd0ca3626bf15bf6ddc9760192213d13e17bc",
+     "size": 1739127,
+     "url": "beta-28-14.zip"
     }
    ],
-   "size": 504803218,
-   "version": "0.15 бета 11"
+   "size": 482324057,
+   "version": "0.15 бета 12"
   }
  ],
  "games": [
