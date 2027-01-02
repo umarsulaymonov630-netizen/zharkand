@@ -2,11 +2,74 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 25,
+   "build": 26,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "2 января 2027",
+     "items": [
+      "«Энергоблок»: машинный зал, лаборатория, гараж",
+      "«Ночной храм»: святилище воды, каньон с мостами",
+      "Боты заходят на точку вместе",
+      "Закупка без рывков"
+     ],
+     "title": "Карты стали больше",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Kraftwerk: Turbinenhalle, Labor, Garage",
+        "Nachttempel: Wasserheiligtum, Schlucht mit Brücken",
+        "Bots stürmen gemeinsam",
+        "Flüssige Kaufphase"
+       ],
+       "title": "Größere Karten"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Power Plant: turbine hall, laboratory, garage",
+        "Night Temple: water sanctuary, canyon with bridges",
+        "Bots attack sites together",
+        "Smooth buy time"
+       ],
+       "title": "Bigger maps"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "発電所：タービン室、研究室、車庫",
+        "夜の神殿：水の聖域、橋のある峡谷",
+        "ボットが一緒に攻め込む",
+        "購入時のカクつきを解消"
+       ],
+       "title": "マップが拡大"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "발전소: 터빈실, 연구실, 차고",
+        "밤의 사원: 물의 성소, 다리 협곡",
+        "봇이 함께 공격",
+        "끊김 없는 구매"
+       ],
+       "title": "더 커진 맵"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "«Energoblok»: mashina zali, laboratoriya, garaj",
+        "«Tungi ibodatxona»: suv ziyoratgohi, koʻprikli kanyon",
+        "Botlar nuqtaga birga kiradi",
+        "Xarid silliq ishlaydi"
+       ],
+       "title": "Xaritalar kattalashdi"
+      }
+     },
+     "version": "0.15 бета 10"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -1125,73 +1188,73 @@
      "url": "qaltis-engine.zip"
     },
     {
-     "sha256": "b834f011ad003512c73c31cbfba4de8ad49aee23cd751ccc2197e0017a167e7c",
+     "sha256": "575e559f64164ee73dcfe23c15f0502c118608bd29abf68518c467894d7c0c94",
      "size": 44321284,
-     "url": "beta-25-1.zip"
+     "url": "beta-26-1.zip"
     },
     {
      "sha256": "2b3edb2eb50754c75d82479f72b7248d9a83075163b5a405791797cdb57d93bf",
      "size": 29224618,
-     "url": "beta-25-2.zip"
+     "url": "beta-26-2.zip"
     },
     {
      "sha256": "8b65213d0312c7a7a0992cc9e3f7a0702936c2e490584716bd2bc5e3ebf8de96",
      "size": 25227125,
-     "url": "beta-25-3.zip"
+     "url": "beta-26-3.zip"
     },
     {
      "sha256": "8b382c8937a27a9955b4f36c259e7a5fdea622354ba3f309b99d3cfb4da8cd57",
      "size": 35883517,
-     "url": "beta-25-4.zip"
+     "url": "beta-26-4.zip"
     },
     {
      "sha256": "bd98be4e59b827967ca365509eefe08c2900496798f62b21f99c5ef80087aa78",
      "size": 45172858,
-     "url": "beta-25-5.zip"
+     "url": "beta-26-5.zip"
     },
     {
      "sha256": "19d441c4d7b9447859aa08adb48ba62247e65bd2c4973a539c32140c94150cab",
      "size": 42340064,
-     "url": "beta-25-6.zip"
+     "url": "beta-26-6.zip"
     },
     {
      "sha256": "4e922d075c7b2e65f399247ef957e99d5bb7d4f6086b930cd1232445cfee328f",
      "size": 36912634,
-     "url": "beta-25-7.zip"
+     "url": "beta-26-7.zip"
     },
     {
-     "sha256": "89104dd1f13154e879d6a4c7d1be8d412f0e64b592c190fb5d37a307082ace72",
-     "size": 42510699,
-     "url": "beta-25-8.zip"
+     "sha256": "eafd60751b3f75bf8c898e63bcfe3ab049cd225e65e56755451c3daf438c127c",
+     "size": 43525009,
+     "url": "beta-26-8.zip"
     },
     {
-     "sha256": "d23111af0506cd28a71290af4e1d47fdb79421a7ddff1adc36f8391fef6d4a8a",
-     "size": 31251900,
-     "url": "beta-25-9.zip"
+     "sha256": "f9682c42f4692e1d614b5abeda3a3bc98a04e899a546619c187925e40531f85a",
+     "size": 33044521,
+     "url": "beta-26-9.zip"
     },
     {
-     "sha256": "7d9a05b1b6c1019830b351126be75af6f5ec3dfc38f175e2a87e6e5bc23fcfe2",
-     "size": 34385652,
-     "url": "beta-25-10.zip"
+     "sha256": "8fd6ae6cd3ee06e4618f138857086cb1d657ab64fd6670d44ca7bbd204e5bf37",
+     "size": 33225195,
+     "url": "beta-26-10.zip"
     },
     {
-     "sha256": "72f1ad4cae8589147d09bc35fb39e16fd54b79b1e528373257576a3f655fa7cc",
-     "size": 38290825,
-     "url": "beta-25-11.zip"
+     "sha256": "7fc2b22a3dbe9c9b2f631ab6ad73c7b479b342b101867705ae7933910d148ac4",
+     "size": 37423358,
+     "url": "beta-26-11.zip"
     },
     {
-     "sha256": "91b794cc47f31cb602a2888dd49fc685609f6169676f6188be5028377b30c446",
-     "size": 41317947,
-     "url": "beta-25-12.zip"
+     "sha256": "579eb6cf3d34c7aea68314b9a7844c111cafdb6c09ba70d175d453d009f34dda",
+     "size": 41973769,
+     "url": "beta-26-12.zip"
     },
     {
-     "sha256": "2a6454c37876c6e8e91767a0cd34afbc7b58b9d043f38e9ad40f4c5d5a61207a",
-     "size": 11465645,
-     "url": "beta-25-13.zip"
+     "sha256": "79cea373458a7e24a245ef337a10c9952277d37a4cbb0ed38d20a5175bbf0f7a",
+     "size": 17037082,
+     "url": "beta-26-13.zip"
     }
    ],
-   "size": 498307829,
-   "version": "0.15 бета 9"
+   "size": 505314095,
+   "version": "0.15 бета 10"
   }
  ],
  "games": [
