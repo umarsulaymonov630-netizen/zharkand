@@ -2,11 +2,24 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 22,
+   "build": 23,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "2 января 2027",
+     "items": [
+      "Новая бомба на клавише 5, установка 3 секунды",
+      "Взрыв с ударной волной",
+      "Кусачки: обезвреживание за 5 секунд вместо 10",
+      "Новый пистолет USP-S",
+      "У M4A1-S снимается глушитель: правая кнопка мыши",
+      "Режим «Прогулка» без ботов"
+     ],
+     "title": "Бомба, кусачки, USP-S",
+     "version": "0.15 бета 7"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -286,58 +299,63 @@
      "url": "game-engine.zip"
     },
     {
-     "sha256": "c28929be8b696390c35d1b957caccbb0b3eb260bb92d327c0ea405597e7df782",
-     "size": 38996298,
-     "url": "beta-22-1.zip"
+     "sha256": "828338ba6f23e1db8dd1ea1a998caddc8939dfe643282a3ae19a37fc2e3bda1e",
+     "size": 39392587,
+     "url": "beta-23-1.zip"
     },
     {
-     "sha256": "4cf1f738f549effe321811733209871bbe3157b70245710f2d2e315b14dfcc4d",
-     "size": 23952776,
-     "url": "beta-22-2.zip"
+     "sha256": "dacf8d4a9c7131f6868ee6a41013b5e8c045d8934197b362d33328fe74d87c14",
+     "size": 27507195,
+     "url": "beta-23-2.zip"
     },
     {
-     "sha256": "7e1f9c82dd3afb0bf93ac1906203b2fba7fb4a86be7259ee53700fdac1d095d8",
-     "size": 27192877,
-     "url": "beta-22-3.zip"
+     "sha256": "2585d6826eec38c0668e50e6f754ae1d7db41687fe03b1df44cd5b984937cec5",
+     "size": 25733723,
+     "url": "beta-23-3.zip"
     },
     {
-     "sha256": "94801d9d0926683e40001c4b43eeec77301dbd07161da6e05809ce699b48f758",
-     "size": 30956173,
-     "url": "beta-22-4.zip"
+     "sha256": "52a0afc17f256ba5a2d7cd7d02310186a77ee30bb53a4ab7e362f00e2d9b2445",
+     "size": 30754981,
+     "url": "beta-23-4.zip"
     },
     {
-     "sha256": "1ad5ea428a306edc2076cd1650486eb752cba1c8b9726ef57235c455042d7d29",
-     "size": 32268572,
-     "url": "beta-22-5.zip"
+     "sha256": "0b08aaba1d15e4ee2b0f78f9b2ac7b1d18550fb7f3f93c0d32119c53e53deb46",
+     "size": 31355576,
+     "url": "beta-23-5.zip"
     },
     {
-     "sha256": "8e6d3c82eed929a0e9d777eeed6c298a72133a4a3c858fe18e7f400fe6006ad1",
-     "size": 40018046,
-     "url": "beta-22-6.zip"
+     "sha256": "f9bc9946301c12dd5cd525fd00852b9cfc2ee59b396cf8f73cefb8cc0944dbb0",
+     "size": 43475234,
+     "url": "beta-23-6.zip"
     },
     {
-     "sha256": "18a597bf5dcced726e783544b882c4f75df95c95f1e924912afc9113917520ae",
-     "size": 32227845,
-     "url": "beta-22-7.zip"
+     "sha256": "9ddc55dbf174f3c55827635d47592721f1068fc8f89156192b004b4c48ced31a",
+     "size": 30828886,
+     "url": "beta-23-7.zip"
     },
     {
-     "sha256": "5a947a00e629a3fe2b929a5dab4b305ac98f83a6cf318ec3ab4fba466322fc07",
-     "size": 36397196,
-     "url": "beta-22-8.zip"
+     "sha256": "fcaf718535df4bf0f07a9b4136e1462d2fe987d472c521fdce6c9774047fc2e3",
+     "size": 36618021,
+     "url": "beta-23-8.zip"
     },
     {
-     "sha256": "4b5b75d768dacc14cea69b341e02fb3b44e06d551450208d518dca03cdac64a3",
-     "size": 41093302,
-     "url": "beta-22-9.zip"
+     "sha256": "f4a32366150a52a00962ee01213dc1371986eef27350221a974fabed12ff0c28",
+     "size": 38715066,
+     "url": "beta-23-9.zip"
     },
     {
-     "sha256": "8f8d8ae8cb3099c60a79bc24f435a4db71f55b46218718f6d523db2a3bfdadb0",
-     "size": 31380270,
-     "url": "beta-22-10.zip"
+     "sha256": "55afd90510ea8d77d03f75b18babdf6f356fb18a698544c01e52f30ef4bd4631",
+     "size": 39910145,
+     "url": "beta-23-10.zip"
+    },
+    {
+     "sha256": "56fe73d049e335cf4472a2679653eb5c00fa82beadb40b69d721e595d7657541",
+     "size": 2874632,
+     "url": "beta-23-11.zip"
     }
    ],
-   "size": 374535551,
-   "version": "0.15 бета 6"
+   "size": 387218242,
+   "version": "0.15 бета 7"
   }
  ],
  "games": [
