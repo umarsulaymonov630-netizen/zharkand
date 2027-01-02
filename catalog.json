@@ -2,11 +2,80 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 26,
+   "build": 27,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "2 января 2027",
+     "items": [
+      "Лампы, окна, факелы и другие вещи отвечают на выстрелы",
+      "На картах закрыты щели, исправлены лестницы и перила",
+      "Выход на крышу «Энергоблока»",
+      "Оптический прицел у «Зоркого», новый звук USP-S",
+      "Оружие распределено по сторонам"
+     ],
+     "title": "Живые карты",
+     "tr": {
+      "de": {
+       "date": "2. Januar 2027",
+       "items": [
+        "Lampen, Fenster, Fackeln und mehr reagieren auf Schüsse",
+        "Lücken geschlossen, Treppen und Geländer korrigiert",
+        "Zugang zum Dach im Kraftwerk",
+        "Zielfernrohr für Zorkiy, neuer USP-S-Klang",
+        "Waffen nach Seiten aufgeteilt"
+       ],
+       "title": "Lebendige Karten"
+      },
+      "en": {
+       "date": "January 2, 2027",
+       "items": [
+        "Lamps, windows, torches and more react to shots",
+        "Gaps closed, stairs and railings fixed on all maps",
+        "Roof access on Power Unit",
+        "Optical scope for Zorkiy, new USP-S sound",
+        "Weapons split by side"
+       ],
+       "title": "Living maps"
+      },
+      "ja": {
+       "date": "2027年1月2日",
+       "items": [
+        "ランプ、窓、たいまつなどが銃撃に反応",
+        "マップの隙間、階段、手すりを修正",
+        "「エネルギーブロック」の屋上へ出られる",
+        "ゾルキーの光学照準、USP-Sの新しい音",
+        "武器が陣営ごとに分かれた"
+       ],
+       "title": "動くマップ"
+      },
+      "ko": {
+       "date": "2027년 1월 2일",
+       "items": [
+        "램프, 창문, 횃불 등이 총격에 반응",
+        "맵의 틈, 계단, 난간 수정",
+        "에너지 블록 옥상 개방",
+        "조르키 광학 조준경, USP-S 새 소리",
+        "무기가 진영별로 나뉨"
+       ],
+       "title": "살아 있는 맵"
+      },
+      "uz": {
+       "date": "2027-yil 2-yanvar",
+       "items": [
+        "Chiroqlar, derazalar, mash’alalar va boshqa narsalar o‘qqa javob beradi",
+        "Xaritalardagi tirqishlar yopildi, zinalar va panjaralar tuzatildi",
+        "«Energoblok» tomiga chiqish",
+        "«Zorkiy» uchun optik nishon, USP-S uchun yangi ovoz",
+        "Qurollar tomonlarga taqsimlandi"
+       ],
+       "title": "Jonli xaritalar"
+      }
+     },
+     "version": "0.15 бета 11"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -1188,73 +1257,73 @@
      "url": "qaltis-engine.zip"
     },
     {
-     "sha256": "575e559f64164ee73dcfe23c15f0502c118608bd29abf68518c467894d7c0c94",
-     "size": 44321284,
-     "url": "beta-26-1.zip"
+     "sha256": "95f94f1595d940ec0bd8c6ab143350555a995955b7d36c98e6b9453023ca1905",
+     "size": 44315248,
+     "url": "beta-27-1.zip"
     },
     {
-     "sha256": "2b3edb2eb50754c75d82479f72b7248d9a83075163b5a405791797cdb57d93bf",
-     "size": 29224618,
-     "url": "beta-26-2.zip"
+     "sha256": "e8cd0e908b43ca951aa15708fd70b5cb54a79e3cb09131cefec0fc21af0b5e9e",
+     "size": 29300209,
+     "url": "beta-27-2.zip"
     },
     {
-     "sha256": "8b65213d0312c7a7a0992cc9e3f7a0702936c2e490584716bd2bc5e3ebf8de96",
-     "size": 25227125,
-     "url": "beta-26-3.zip"
+     "sha256": "8e0e0b9c8de43f18f3566e41f535e7ccfe8708bc4e3b50707ee6a7486036b813",
+     "size": 25169128,
+     "url": "beta-27-3.zip"
     },
     {
-     "sha256": "8b382c8937a27a9955b4f36c259e7a5fdea622354ba3f309b99d3cfb4da8cd57",
-     "size": 35883517,
-     "url": "beta-26-4.zip"
+     "sha256": "860db3a9f3913f0fdf51fd2577379e8537ce65ef5e665727e49e9f964af36c71",
+     "size": 35858617,
+     "url": "beta-27-4.zip"
     },
     {
-     "sha256": "bd98be4e59b827967ca365509eefe08c2900496798f62b21f99c5ef80087aa78",
-     "size": 45172858,
-     "url": "beta-26-5.zip"
+     "sha256": "fc81367c608d29f9dc479f3d6116242ca2bb31f1d917477705d145a7ac29fcb7",
+     "size": 45255568,
+     "url": "beta-27-5.zip"
     },
     {
-     "sha256": "19d441c4d7b9447859aa08adb48ba62247e65bd2c4973a539c32140c94150cab",
-     "size": 42340064,
-     "url": "beta-26-6.zip"
+     "sha256": "cdcae0b0f13f490e5f4e203a1a0c9b97d4ee4c6df110c449d09660a8dd5fc0c9",
+     "size": 42336863,
+     "url": "beta-27-6.zip"
     },
     {
-     "sha256": "4e922d075c7b2e65f399247ef957e99d5bb7d4f6086b930cd1232445cfee328f",
-     "size": 36912634,
-     "url": "beta-26-7.zip"
+     "sha256": "5454df37b7473d6ada4302a1e0f39c997000f29bf98212146d9ead012843d424",
+     "size": 36847888,
+     "url": "beta-27-7.zip"
     },
     {
-     "sha256": "eafd60751b3f75bf8c898e63bcfe3ab049cd225e65e56755451c3daf438c127c",
-     "size": 43525009,
-     "url": "beta-26-8.zip"
+     "sha256": "556abf72ac6b45d5005cf510d07928f08e6297a14c720b902ca23e3177058dc1",
+     "size": 43113810,
+     "url": "beta-27-8.zip"
     },
     {
-     "sha256": "f9682c42f4692e1d614b5abeda3a3bc98a04e899a546619c187925e40531f85a",
-     "size": 33044521,
-     "url": "beta-26-9.zip"
+     "sha256": "47801b3fcd09b1295d03bb939feafb5dbf864255e6508132e6d67a29b466e1a1",
+     "size": 33061192,
+     "url": "beta-27-9.zip"
     },
     {
-     "sha256": "8fd6ae6cd3ee06e4618f138857086cb1d657ab64fd6670d44ca7bbd204e5bf37",
-     "size": 33225195,
-     "url": "beta-26-10.zip"
+     "sha256": "2dd1ad500ff77c666c8b52537a4e0fbc1f7644b97660180444e9328683e033c4",
+     "size": 33383948,
+     "url": "beta-27-10.zip"
     },
     {
-     "sha256": "7fc2b22a3dbe9c9b2f631ab6ad73c7b479b342b101867705ae7933910d148ac4",
-     "size": 37423358,
-     "url": "beta-26-11.zip"
+     "sha256": "228381d21b201099fe70f2830cd9116f2b2f661f400d74f077ff634972b5d244",
+     "size": 37458960,
+     "url": "beta-27-11.zip"
     },
     {
-     "sha256": "579eb6cf3d34c7aea68314b9a7844c111cafdb6c09ba70d175d453d009f34dda",
-     "size": 41973769,
-     "url": "beta-26-12.zip"
+     "sha256": "3c3efe96005a67270ca384cd743fa1f92b4f2339bdd0089b5dc04a9049aef2be",
+     "size": 41921370,
+     "url": "beta-27-12.zip"
     },
     {
-     "sha256": "79cea373458a7e24a245ef337a10c9952277d37a4cbb0ed38d20a5175bbf0f7a",
-     "size": 17037082,
-     "url": "beta-26-13.zip"
+     "sha256": "447155e6ddaff0adcf6273a0944512956da665cb7184a794daeb3c3a85ca6eec",
+     "size": 16777356,
+     "url": "beta-27-13.zip"
     }
    ],
-   "size": 505314095,
-   "version": "0.15 бета 10"
+   "size": 504803218,
+   "version": "0.15 бета 11"
   }
  ],
  "games": [
