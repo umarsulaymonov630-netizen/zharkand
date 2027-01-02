@@ -2,11 +2,22 @@
  "beta": [
   {
    "about": "Шутер от первого лица. Первая карта: Жарканд, город жары.",
-   "build": 21,
+   "build": 22,
    "exe": "Zharkand.exe",
    "id": "zharkand",
    "name": "Qaltis",
    "news": [
+    {
+     "date": "2 января 2027",
+     "items": [
+      "Формат 4:3 и своё разрешение больше не в пикселях: надписи всегда чёткие, картинка сглаживается",
+      "По лестницам ходится ровно, боец не цепляется за углы и перила",
+      "Горшки, корзины и шины больше не держат",
+      "Боец в меню «Ночного храма» стоит на земле, крышки камней не светятся"
+     ],
+     "title": "Чёткая картинка и лестницы",
+     "version": "0.15 бета 6"
+    },
     {
      "date": "2 января 2027",
      "items": [
@@ -275,58 +286,58 @@
      "url": "game-engine.zip"
     },
     {
-     "sha256": "fac05795e755e3a0224b7e2cfbef1dbd3d0d5616a660370945acb9e3646a925d",
+     "sha256": "c28929be8b696390c35d1b957caccbb0b3eb260bb92d327c0ea405597e7df782",
      "size": 38996298,
-     "url": "beta-21-1.zip"
+     "url": "beta-22-1.zip"
     },
     {
      "sha256": "4cf1f738f549effe321811733209871bbe3157b70245710f2d2e315b14dfcc4d",
      "size": 23952776,
-     "url": "beta-21-2.zip"
+     "url": "beta-22-2.zip"
     },
     {
      "sha256": "7e1f9c82dd3afb0bf93ac1906203b2fba7fb4a86be7259ee53700fdac1d095d8",
      "size": 27192877,
-     "url": "beta-21-3.zip"
+     "url": "beta-22-3.zip"
     },
     {
      "sha256": "94801d9d0926683e40001c4b43eeec77301dbd07161da6e05809ce699b48f758",
      "size": 30956173,
-     "url": "beta-21-4.zip"
+     "url": "beta-22-4.zip"
     },
     {
-     "sha256": "8376ab66e541f82eb3480b81117de7be4a86464735c83277cb29648508075bac",
-     "size": 32268567,
-     "url": "beta-21-5.zip"
+     "sha256": "1ad5ea428a306edc2076cd1650486eb752cba1c8b9726ef57235c455042d7d29",
+     "size": 32268572,
+     "url": "beta-22-5.zip"
     },
     {
-     "sha256": "77167d68bcf46fd74dfe6d9214a31507d34710f46a136a2bbdb89588448744a3",
+     "sha256": "8e6d3c82eed929a0e9d777eeed6c298a72133a4a3c858fe18e7f400fe6006ad1",
      "size": 40018046,
-     "url": "beta-21-6.zip"
+     "url": "beta-22-6.zip"
     },
     {
      "sha256": "18a597bf5dcced726e783544b882c4f75df95c95f1e924912afc9113917520ae",
      "size": 32227845,
-     "url": "beta-21-7.zip"
+     "url": "beta-22-7.zip"
     },
     {
      "sha256": "5a947a00e629a3fe2b929a5dab4b305ac98f83a6cf318ec3ab4fba466322fc07",
      "size": 36397196,
-     "url": "beta-21-8.zip"
+     "url": "beta-22-8.zip"
     },
     {
-     "sha256": "7504a99a3586496e13efdc28473144f96ab4e0ad82b4b2832cc619b94e02c31c",
-     "size": 40843498,
-     "url": "beta-21-9.zip"
+     "sha256": "4b5b75d768dacc14cea69b341e02fb3b44e06d551450208d518dca03cdac64a3",
+     "size": 41093302,
+     "url": "beta-22-9.zip"
     },
     {
-     "sha256": "48166b504129fcb2b54c40066e9301ee58521d7f98e3b28d753af679561b9490",
-     "size": 31628991,
-     "url": "beta-21-10.zip"
+     "sha256": "8f8d8ae8cb3099c60a79bc24f435a4db71f55b46218718f6d523db2a3bfdadb0",
+     "size": 31380270,
+     "url": "beta-22-10.zip"
     }
    ],
-   "size": 374534463,
-   "version": "0.15 бета 5"
+   "size": 374535551,
+   "version": "0.15 бета 6"
   }
  ],
  "games": [
